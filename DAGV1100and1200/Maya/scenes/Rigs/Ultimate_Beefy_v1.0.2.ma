@@ -1,6 +1,6 @@
 //Maya ASCII 2027 scene
 //Name: Ultimate_Beefy_v1.0.2.ma
-//Last modified: Mon, Dec 07, 2026 09:46:24 PM
+//Last modified: Mon, Dec 07, 2026 09:52:13 PM
 //Codeset: UTF-8
 requires maya "2027";
 requires -nodeType "aiOptions" -nodeType "aiAOVDriver" -nodeType "aiAOVFilter" "mtoa" "5.6.2";
@@ -11,19 +11,19 @@ fileInfo "product" "Maya 2027";
 fileInfo "version" "2027";
 fileInfo "cutIdentifier" "202606171832-bee0ff2c7e";
 fileInfo "osv" "Mac OS X 20.5";
-fileInfo "UUID" "26E6E57F-CB4D-242C-98B6-C698433D15FC";
+fileInfo "UUID" "DC21EBB7-CD46-0709-9B39-06BB2BFC139E";
 createNode transform -s -n "persp";
 	rename -uid "EBD02FD9-41CB-3111-E39A-BCAAD6B3E8B1";
 	setAttr ".v" no;
-	setAttr ".t" -type "double3" 8.0043054258048087 8.8853436207285199 36.967592450067251 ;
-	setAttr ".r" -type "double3" -365.13835228936972 1453.3999999994387 -1.0217392929032734e-16 ;
+	setAttr ".t" -type "double3" -1.9182141503862273 6.8645819147411009 22.138075121343739 ;
+	setAttr ".r" -type "double3" -363.33835228939029 1434.5999999994112 4.9917703432682919e-17 ;
 	setAttr ".rp" -type "double3" 7.1054273576010019e-15 4.4408920985006262e-16 0 ;
 	setAttr ".rpt" -type "double3" -4.3299103295436749e-15 6.0575616876292934e-16 -1.7893416947381084e-14 ;
 createNode camera -s -n "perspShape" -p "persp";
 	rename -uid "D1306E21-4CD5-9440-DF7B-6EB1CA47D21F";
 	setAttr -k off ".v" no;
 	setAttr ".fl" 34.999999999999986;
-	setAttr ".coi" 35.124909552289765;
+	setAttr ".coi" 19.3202186623876;
 	setAttr ".imn" -type "string" "persp";
 	setAttr ".den" -type "string" "persp_depth";
 	setAttr ".man" -type "string" "persp_mask";
@@ -167,7 +167,7 @@ createNode parentConstraint -n "Beefy_NeckBtmClstrG_parentConstraint1" -p "Beefy
 	setAttr ".erp" yes;
 	setAttr ".tg[0].tot" -type "double3" 0 4.4408920985006262e-16 9.8607613152626476e-32 ;
 	setAttr ".tg[0].tor" -type "double3" 71.83480718918328 89.999999999999986 0 ;
-	setAttr ".lr" -type "double3" 0.57386301732611733 0.48538678477100089 0.56268482568895861 ;
+	setAttr ".lr" -type "double3" 0.11292030637558047 0.57361050686238324 -0.1858713171869634 ;
 	setAttr ".rst" -type "double3" -1.9721522630525295e-31 0 -4.163336342344337e-16 ;
 	setAttr ".rsrr" -type "double3" -3.1805546814635116e-15 2.2263882770244611e-14 2.2263882770244611e-14 ;
 	setAttr ".int" 2;
@@ -203,7 +203,7 @@ createNode parentConstraint -n "Beefy_HeadClstrG_parentConstraint1" -p "Beefy_He
 	setAttr ".erp" yes;
 	setAttr ".tg[0].tot" -type "double3" 0 0 -1.4791141972893971e-31 ;
 	setAttr ".tg[0].tor" -type "double3" 84.384438911030045 89.999999999999986 0 ;
-	setAttr ".lr" -type "double3" 0.57386301732613954 0.48538678477100683 0.56268482568898404 ;
+	setAttr ".lr" -type "double3" 0.11292030637559317 0.5736105068623798 -0.18587131718696645 ;
 	setAttr ".rst" -type "double3" 1.9721522630525295e-31 0 0 ;
 	setAttr ".rsrr" -type "double3" -9.541664044390544e-15 1.9083328088781104e-14 3.1805546814635168e-14 ;
 	setAttr ".int" 2;
@@ -655,7 +655,7 @@ createNode parentConstraint -n "Beefy_SpineTopIKCG_parentConstraint1" -p "Beefy_
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" -3.1159094036430979 0.48538678477097952 0.56268482568895883 ;
+	setAttr ".lr" -type "double3" 0.11292030637556845 0.57361050686234827 -0.1858713171869906 ;
 	setAttr ".rst" -type "double3" -8.4855716190236681e-16 6.7567879825507093 0.1201516985893247 ;
 	setAttr ".int" 2;
 	setAttr -k on ".w0";
@@ -856,7 +856,7 @@ createNode parentConstraint -n "Beefy_Spine04FKCG_parentConstraint1" -p "Beefy_S
 	setAttr ".erp" yes;
 	setAttr ".tg[0].tot" -type "double3" -4.0799562395370205e-16 0.74342954917424819 
 		0.012371851019451111 ;
-	setAttr ".lr" -type "double3" -3.1159094036430961 0.48538678477097952 0.56268482568895883 ;
+	setAttr ".lr" -type "double3" 0.11292030637556845 0.57361050686234816 -0.1858713171869906 ;
 	setAttr ".rst" -type "double3" 0 0 -1.3877787807814457e-17 ;
 	setAttr ".int" 2;
 	setAttr -k on ".w0";
@@ -940,7 +940,7 @@ createNode parentConstraint -n "Beefy_SpineTopJIK_parentConstraint1" -p "Beefy_S
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" -6.3674791546988176 0.48538678477097963 0.56268482568895895 ;
+	setAttr ".lr" -type "double3" 0.11292030637556846 0.57361050686234849 -0.18587131718699063 ;
 	setAttr ".rst" -type "double3" -1.1404784270231025e-15 9.0812632030494456 0.16148637518314105 ;
 	setAttr ".int" 2;
 	setAttr -k on ".w0";
@@ -1043,7 +1043,6 @@ createNode orientConstraint -n "Beefy_HeadCG_orientConstraint1" -p "Beefy_HeadCG
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
 	setAttr -s 2 ".tg";
-	setAttr ".lr" -type "double3" -2.3854160110976376e-15 0 0 ;
 	setAttr -k on ".w0";
 	setAttr -k on ".w1";
 createNode parentConstraint -n "Beefy_HeadCG2_parentConstraint1" -p "Beefy_HeadCG2";
@@ -1063,7 +1062,7 @@ createNode parentConstraint -n "Beefy_HeadCG2_parentConstraint1" -p "Beefy_HeadC
 	setAttr ".erp" yes;
 	setAttr ".tg[0].tot" -type "double3" -2.7458396852194987e-16 0.56321276060313874 
 		0.18479587154080368 ;
-	setAttr ".lr" -type "double3" 0.57386301732613221 0.48538678477097941 0.56268482568895872 ;
+	setAttr ".lr" -type "double3" 0.11292030637556845 0.57361050686234871 -0.1858713171869906 ;
 	setAttr ".rst" -type "double3" 0 8.8817841970012523e-16 1.3877787807814457e-17 ;
 	setAttr ".int" 2;
 	setAttr -k on ".w0";
@@ -1129,7 +1128,7 @@ createNode parentConstraint -n "Beefy_Neck01CG_parentConstraint1" -p "Beefy_Neck
 	setAttr ".erp" yes;
 	setAttr ".tg[0].tot" -type "double3" -5.135041734298975e-16 0.56754750853575686 
 		-0.21378345923347936 ;
-	setAttr ".lr" -type "double3" -6.3674791546988185 0.48538678477097952 0.56268482568895895 ;
+	setAttr ".lr" -type "double3" 0.11292030637556845 0.57361050686234849 -0.1858713171869906 ;
 	setAttr ".rst" -type "double3" 0 0 -1.3877787807814457e-17 ;
 	setAttr ".int" 2;
 	setAttr -k on ".w0";
@@ -1225,7 +1224,7 @@ createNode parentConstraint -n "Beefy_NeckUpLctr_parentConstraint1" -p "Beefy_Ne
 	setAttr ".tg[0].tor" -type "double3" 71.83480718918328 89.999999999999986 0 ;
 	setAttr ".tg[1].tot" -type "double3" -0.23129340592705105 -0.52551156010277378 -1.3810855891069021e-15 ;
 	setAttr ".tg[1].tor" -type "double3" 84.384438911030045 89.999999999999986 0 ;
-	setAttr ".lr" -type "double3" 0.57386301732612843 0.48538678477100378 0.56268482568897116 ;
+	setAttr ".lr" -type "double3" 0.11292030637558681 0.57361050686238146 -0.18587131718696492 ;
 	setAttr ".rst" -type "double3" -9.8607613152626476e-32 7.605941871388036 0.5915208696202976 ;
 	setAttr ".rsrr" -type "double3" -6.3611093629270288e-15 2.0673605429512861e-14 2.7034714792439894e-14 ;
 	setAttr ".int" 2;
@@ -1306,7 +1305,7 @@ createNode parentConstraint -n "Beefy_lLegSwitchCG_parentConstraint1" -p "Beefy_
 	setAttr ".tg[0].tot" -type "double3" 1.1102230246251565e-16 -1.1102230246251565e-16 
 		0 ;
 	setAttr ".tg[0].tor" -type "double3" -47.239146822297201 89.999999999997627 0 ;
-	setAttr ".lr" -type "double3" 0.00010543822643429153 1.9440612877370575e-05 2.1241656741970267e-05 ;
+	setAttr ".lr" -type "double3" 0.00025715700869282694 4.5507042886546829e-05 4.9843995430251733e-05 ;
 	setAttr ".rst" -type "double3" 0 -1.1102230246251565e-16 0 ;
 	setAttr ".rsrr" -type "double3" -2.5444437451701946e-14 -3.4286379466176712e-12 
 		-2.0673605429512781e-13 ;
@@ -2023,7 +2022,7 @@ createNode parentConstraint -n "Beefy_lArmSwitchCG_parentConstraint1" -p "Beefy_
 	setAttr ".erp" yes;
 	setAttr ".tg[0].tot" -type "double3" 0 0 -2.7755575615628914e-17 ;
 	setAttr ".tg[0].tor" -type "double3" 0 1.9107452371703194e-16 -1.0596269847860524e-14 ;
-	setAttr ".lr" -type "double3" 26.212392306230146 -69.607446850503152 -177.2350704458197 ;
+	setAttr ".lr" -type "double3" -21.335971882534345 -43.062610866208068 -130.862484317042 ;
 	setAttr ".rst" -type "double3" 0 0 -2.7755575615628914e-17 ;
 	setAttr ".int" 2;
 	setAttr -k on ".w0";
@@ -2365,7 +2364,7 @@ createNode parentConstraint -n "Beefy_lWristFKCG_parentConstraint1" -p "Beefy_lW
 	setAttr ".erp" yes;
 	setAttr ".tg[0].tot" -type "double3" 1.7345896108255472 2.6645352591003757e-15 2.2759572004815709e-15 ;
 	setAttr ".tg[0].tor" -type "double3" 0 0.011361722339104425 0 ;
-	setAttr ".lr" -type "double3" -66.538148953587836 -110.19159400063424 -6.9790441444701665 ;
+	setAttr ".lr" -type "double3" 11.713799151614003 -51.980976682855378 -100.56627299932687 ;
 	setAttr ".rst" -type "double3" 8.8817841970012523e-16 -8.8817841970012523e-16 -2.7755575615628914e-17 ;
 	setAttr ".rsrr" -type "double3" 0 -3.1060104311167156e-18 0 ;
 	setAttr ".int" 2;
@@ -2466,7 +2465,7 @@ createNode parentConstraint -n "Beefy_lElbowFKCG_parentConstraint1" -p "Beefy_lE
 	setAttr ".tg[0].tot" -type "double3" 1.6076227794507398 -4.4408920985006262e-15 
 		-4.163336342344337e-17 ;
 	setAttr ".tg[0].tor" -type "double3" 0 -0.023620770794811202 -4.2385082159946918e-14 ;
-	setAttr ".lr" -type "double3" 19.604167477747595 19.320497125356315 -65.440656893925691 ;
+	setAttr ".lr" -type "double3" 8.6091336576425341 33.347273021483574 -86.531716419194282 ;
 	setAttr ".rst" -type "double3" -1.3322676295501878e-15 -5.3290705182007514e-15 -5.5511151231257827e-17 ;
 	setAttr ".rsrr" -type "double3" 0 -0.011361722339104425 0 ;
 	setAttr ".int" 2;
@@ -2672,7 +2671,7 @@ createNode parentConstraint -n "Beefy_lClavicleCG_parentConstraint1" -p "Beefy_l
 	setAttr ".erp" yes;
 	setAttr ".tg[0].tot" -type "double3" 0.79190493033839349 0.34453912326971547 -6.9388939039072284e-17 ;
 	setAttr ".tg[0].tor" -type "double3" 0 0 -27.316466023052065 ;
-	setAttr ".lr" -type "double3" -5.8841787713098279 -2.4854771800646236 -26.599022475999192 ;
+	setAttr ".lr" -type "double3" -0.16291337420044272 0.56146207817630922 -27.503700820348001 ;
 	setAttr ".rst" -type "double3" 3.3306690738754696e-16 1.7763568394002505e-15 4.163336342344337e-17 ;
 	setAttr ".rsrr" -type "double3" 0 0 -27.316466023052065 ;
 	setAttr ".int" 2;
@@ -2708,7 +2707,7 @@ createNode parentConstraint -n "Beefy_lArmIKFKG_parentConstraint1" -p "Beefy_lAr
 	setAttr ".tg[0].tot" -type "double3" 4.4408920985006262e-16 0 -1.3877787807814457e-17 ;
 	setAttr ".tg[0].tor" -type "double3" -5.1843563640602701e-14 -5.3401712826115012e-14 
 		0 ;
-	setAttr ".lr" -type "double3" -5.8841787713097835 -2.4854771800645721 -26.599022475999185 ;
+	setAttr ".lr" -type "double3" -0.16291337420039612 0.5614620781763765 -27.503700820348001 ;
 	setAttr ".rst" -type "double3" 0.79190493033839249 7.101327105820423 0.12015169858932456 ;
 	setAttr ".rsrr" -type "double3" 5.1297933290375723e-14 5.8289065671674136e-14 -27.316466023052065 ;
 	setAttr ".int" 2;
@@ -2738,7 +2737,7 @@ createNode parentConstraint -n "Beefy_lShoulderJFK_parentConstraint1" -p "Beefy_
 		-4.163336342344337e-17 ;
 	setAttr ".tg[0].tor" -type "double3" 3.9680150982239214e-16 5.2957477850540014e-16 
 		-4.238507842126442e-14 ;
-	setAttr ".lr" -type "double3" 22.957722595441261 24.92571409764528 -64.756953523161684 ;
+	setAttr ".lr" -type "double3" 9.3017352653261387 33.218641719588554 -85.962132639028965 ;
 	setAttr ".rst" -type "double3" 0.95481368283298851 -5.3290705182007514e-15 -4.163336342344337e-16 ;
 	setAttr ".rsrr" -type "double3" 5.8237695583438406e-18 4.9502041245922665e-18 -2.8624991801413954e-14 ;
 	setAttr ".int" 2;
@@ -2747,14 +2746,14 @@ createNode joint -n "Beefy_lShoulderJIK" -p "Beefy_lArmIKFKG";
 	rename -uid "922AF5DB-4A20-5A70-6249-A9935C1F92E3";
 	setAttr ".v" no;
 	setAttr ".t" -type "double3" 0.95481368283298695 -1.7763568394002505e-15 -3.7470027081099033e-16 ;
-	setAttr ".r" -type "double3" 7.6511423978438318 9.4243758896092835 3.140922155811142 ;
+	setAttr ".r" -type "double3" 0.84373767923274146 11.078810240619658 2.296426473797597 ;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jo" -type "double3" -3.8825131277650785e-19 0.01225904845570676 27.316466023052094 ;
 createNode joint -n "Beefy_lElbowJIK" -p "Beefy_lShoulderJIK";
 	rename -uid "DF9DDFF8-4804-B374-D508-3D84063EF7AC";
 	setAttr ".t" -type "double3" 1.6076227794507403 0 -1.3877787807814457e-17 ;
-	setAttr ".r" -type "double3" 1.0190053357379444e-14 -20.900912131411765 5.7040466265304976e-13 ;
+	setAttr ".r" -type "double3" 1.1122221426550556e-14 -22.721412396294848 6.2258427294394555e-13 ;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jo" -type "double3" 0 -0.023620770794811546 0 ;
@@ -2785,7 +2784,7 @@ createNode parentConstraint -n "Beefy_lWristJIK_parentConstraint1" -p "Beefy_lWr
 		-1.5040330092475074e-12 ;
 	setAttr ".tg[0].tor" -type "double3" 1.9878466759146985e-16 0.011083077238830329 
 		2.8624992133171654e-14 ;
-	setAttr ".lr" -type "double3" -1.6270962561136024 10.716009411337149 -2.1512133185527467 ;
+	setAttr ".lr" -type "double3" -1.31709602805407 11.086890991898164 -1.7178238728060156 ;
 	setAttr ".rst" -type "double3" 1.7345896108255463 -8.8817841970012523e-16 1.3877787807814457e-17 ;
 	setAttr ".rsrr" -type "double3" 0 -1.5530052155583574e-18 0 ;
 	setAttr ".int" 2;
@@ -2859,14 +2858,14 @@ createNode joint -n "Beefy_lHipJIK" -p "Beefy_lLegIKFKG";
 	rename -uid "6F72CDCE-4DC7-BD2B-ED17-E796EB5D56EF";
 	setAttr ".v" no;
 	setAttr ".t" -type "double3" 0.59162528162515216 -0.45179241540083526 -2.7755575615628914e-17 ;
-	setAttr ".r" -type "double3" -12.197935617072112 16.529341817491261 16.091555413104221 ;
+	setAttr ".r" -type "double3" -13.175970302914221 15.458034604517525 12.176602387095119 ;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jo" -type "double3" 90.087823761468556 -0.012340933193344889 -89.988833703038608 ;
 createNode joint -n "Beefy_lKneeJIK" -p "Beefy_lHipJIK";
 	rename -uid "56D2A277-4EAE-4781-FB4D-8F867DEF5C65";
 	setAttr ".t" -type "double3" 1.3621744488908338 -2.017158141909281e-16 -9.9920072216264089e-16 ;
-	setAttr ".r" -type "double3" 7.0142563664501421e-15 0.00041194570950626482 -28.555524730505294 ;
+	setAttr ".r" -type "double3" 5.0020765494564615e-15 0.00029377083834951644 -20.650670985124712 ;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jo" -type "double3" 0.032414643050618815 0.0041268325407815025 -5.5214747186665072 ;
@@ -2874,14 +2873,14 @@ createNode joint -n "Beefy_lKneeJIK" -p "Beefy_lHipJIK";
 createNode joint -n "Beefy_lAnkleJIK" -p "Beefy_lKneeJIK";
 	rename -uid "C5D17844-4F6F-0790-CFBD-1AB49E8D0E00";
 	setAttr ".t" -type "double3" 1.3084132429358593 5.5511151231257827e-16 3.3306690738754696e-16 ;
-	setAttr ".r" -type "double3" 5.4325823774538762 -18.749511396905579 10.291304451815991 ;
+	setAttr ".r" -type "double3" 5.4470833012065549 -18.501125682738923 6.2886551055448097 ;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jo" -type "double3" -0.096729489852008022 0.07285871430007268 48.269937611481112 ;
 createNode joint -n "Beefy_lBallJIK" -p "Beefy_lAnkleJIK";
 	rename -uid "86B4B01A-4BF9-82BD-C5DA-AEA6543517B1";
 	setAttr ".t" -type "double3" 0.90811635649116229 2.2204460492503131e-16 0 ;
-	setAttr ".r" -type "double3" -2.0286934506668106e-05 -1.9156402085630623e-21 -5.5151015923625887e-19 ;
+	setAttr ".r" -type "double3" -4.8793796691526903e-05 -4.6077958841066727e-21 -1.3264830401550418e-18 ;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jo" -type "double3" 0 0 47.239146822297187 ;
@@ -2933,7 +2932,7 @@ createNode parentConstraint -n "Beefy_lWristJG2_parentConstraint1" -p "Beefy_lWr
 	setAttr ".tg[0].tot" -type "double3" 4.4408920985006262e-16 0 0 ;
 	setAttr ".tg[0].tor" -type "double3" -7.0369773710944259e-14 0.011361722339105665 
 		-1.2852620364273309e-17 ;
-	setAttr ".lr" -type "double3" -66.538127572095405 -110.19159642962506 -6.9790620051004693 ;
+	setAttr ".lr" -type "double3" 11.713799168836642 -51.980978542780427 -100.56627175752526 ;
 	setAttr ".rst" -type "double3" 3.2478656768798824 6.6631584167480487 0.11980773040233204 ;
 	setAttr ".rsrr" -type "double3" 0 9.0229603023940589e-16 0 ;
 	setAttr ".int" 2;
@@ -3054,7 +3053,7 @@ createNode parentConstraint -n "Beefy_lThumbJ3_parentConstraint1" -p "Beefy_lThu
 		-3.5527136788005009e-15 ;
 	setAttr ".tg[0].tor" -type "double3" -29.251569998502262 5.7275635458635015e-13 
 		-7.0760273743681792e-13 ;
-	setAttr ".lr" -type "double3" -0.33129408212764666 4.5929778734294366 -8.2468826744645014 ;
+	setAttr ".lr" -type "double3" -4.9806586004884297 16.84807794671276 -32.732231246530503 ;
 	setAttr ".rst" -type "double3" 0.26034945122721287 -2.6645352591003757e-15 1.1546319456101628e-14 ;
 	setAttr ".int" 2;
 	setAttr -k on ".w0";
@@ -3077,7 +3076,7 @@ createNode parentConstraint -n "Beefy_lThumbJ2_parentConstraint1" -p "Beefy_lThu
 		-5.3290705182007514e-15 ;
 	setAttr ".tg[0].tor" -type "double3" -29.251569998502269 5.9317344809294586e-13 
 		-7.1562480332929128e-13 ;
-	setAttr ".lr" -type "double3" -7.0188428799198643 3.8133832575556581 1.1665555695043959 ;
+	setAttr ".lr" -type "double3" -6.4435793823907419 18.828386110559574 -37.504644232445081 ;
 	setAttr ".rst" -type "double3" 0.31524893129616938 8.8817841970012523e-16 0 ;
 	setAttr ".int" 2;
 	setAttr -k on ".w0";
@@ -3100,7 +3099,7 @@ createNode parentConstraint -n "Beefy_lThumbJ1_parentConstraint1" -p "Beefy_lThu
 		-1.7763568394002505e-15 ;
 	setAttr ".tg[0].tor" -type "double3" -29.251569998502283 6.1384705352245884e-13 
 		-7.1244424864782786e-13 ;
-	setAttr ".lr" -type "double3" 22.077862818142673 5.0066888871641755 -7.2463301299222742 ;
+	setAttr ".lr" -type "double3" -2.8007921019900839 12.968045411588831 -24.278327016129285 ;
 	setAttr ".rst" -type "double3" 0.38630083133979642 -0.013712490519715459 0.29295910316035273 ;
 	setAttr ".rsrr" -type "double3" 7.9513867036562613e-15 -8.8558569411999793e-13 3.2759713219074225e-13 ;
 	setAttr ".int" 2;
@@ -3169,7 +3168,7 @@ createNode parentConstraint -n "Beefy_lFinger1J3_parentConstraint1" -p "Beefy_lF
 	setAttr ".erp" yes;
 	setAttr ".tg[0].tot" -type "double3" 1.7763568394002505e-15 1.7763568394002505e-15 
 		1.6653345369377348e-16 ;
-	setAttr ".lr" -type "double3" 1.1631591847812977 1.9391504293337221 -5.5938497837428311 ;
+	setAttr ".lr" -type "double3" 1.1656740959040421 7.8583194563497321 -40.230059083267427 ;
 	setAttr ".rst" -type "double3" 0.2753156040303919 8.8817841970012523e-16 0 ;
 	setAttr ".int" 2;
 	setAttr -k on ".w0";
@@ -3190,7 +3189,7 @@ createNode parentConstraint -n "Beefy_lFinger1J2_parentConstraint1" -p "Beefy_lF
 	setAttr ".erp" yes;
 	setAttr ".tg[0].tot" -type "double3" 8.8817841970012523e-16 0 5.5511151231257827e-17 ;
 	setAttr ".tg[0].tor" -type "double3" 0 1.9107452371703189e-16 -1.0596269847860524e-14 ;
-	setAttr ".lr" -type "double3" -2.6246104961158538 1.8159430589590286 -3.4735493457158837 ;
+	setAttr ".lr" -type "double3" -2.6317932720919552 4.6456034857940463 -32.036075723110109 ;
 	setAttr ".rst" -type "double3" 0.26523944865105875 -1.7763568394002505e-15 0 ;
 	setAttr ".int" 2;
 	setAttr -k on ".w0";
@@ -3213,7 +3212,7 @@ createNode parentConstraint -n "Beefy_lFinger1J1_parentConstraint1" -p "Beefy_lF
 		5.5511151231257827e-17 ;
 	setAttr ".tg[0].tor" -type "double3" -4.4139062980501586e-32 -5.8864385889997511e-16 
 		1.0596269847860519e-14 ;
-	setAttr ".lr" -type "double3" -7.3899888973390624 1.1510943908853093 -5.2991126300599767 ;
+	setAttr ".lr" -type "double3" -20.666848265946463 3.9077992898626159 -21.930089286822941 ;
 	setAttr ".rst" -type "double3" 0.45989622115200568 -3.5527136788005009e-15 0.23076166654178584 ;
 	setAttr ".int" 2;
 	setAttr -k on ".w0";
@@ -3272,7 +3271,7 @@ createNode parentConstraint -n "Beefy_lFinger2J3_parentConstraint1" -p "Beefy_lF
 	setAttr ".tg[0].tot" -type "double3" 1.7763568394002505e-15 0 2.7755575615628914e-17 ;
 	setAttr ".tg[0].tor" -type "double3" 1.9107452371703187e-16 -7.7101438744379268e-18 
 		-1.0596269847860524e-14 ;
-	setAttr ".lr" -type "double3" 0 0 -1.9604189933981635 ;
+	setAttr ".lr" -type "double3" 0 0 -32.321567619965307 ;
 	setAttr ".rst" -type "double3" 0.25348393404183955 0 0 ;
 	setAttr ".int" 2;
 	setAttr -k on ".w0";
@@ -3294,7 +3293,7 @@ createNode parentConstraint -n "Beefy_lFinger2J2_parentConstraint1" -p "Beefy_lF
 	setAttr ".tg[0].tot" -type "double3" 8.8817841970012523e-16 8.8817841970012523e-16 
 		2.7755575615628914e-17 ;
 	setAttr ".tg[0].tor" -type "double3" 1.6622644026809814e-16 0 0 ;
-	setAttr ".lr" -type "double3" 0 0 -0.38884723092494239 ;
+	setAttr ".lr" -type "double3" 0 0 -26.259790821854327 ;
 	setAttr ".rst" -type "double3" 0.27363624480050142 -8.8817841970012523e-16 9.7144514654701197e-17 ;
 	setAttr ".int" 2;
 	setAttr -k on ".w0";
@@ -3315,7 +3314,7 @@ createNode parentConstraint -n "Beefy_lFinger2J1_parentConstraint1" -p "Beefy_lF
 	setAttr ".erp" yes;
 	setAttr ".tg[0].tot" -type "double3" 1.7763568394002505e-15 0 2.6020852139652106e-17 ;
 	setAttr ".tg[0].tor" -type "double3" 0 -1.9107452371703554e-16 1.0596269847860519e-14 ;
-	setAttr ".lr" -type "double3" 0 0 -5.2380802125447419 ;
+	setAttr ".lr" -type "double3" 0 0 -31.667089376825356 ;
 	setAttr ".rst" -type "double3" 0.45317878423244906 -1.1546319456101628e-14 -0.10664412379264832 ;
 	setAttr ".int" 2;
 	setAttr -k on ".w0";
@@ -3485,7 +3484,7 @@ createNode parentConstraint -n "Beefy_lThumbJ2CG_parentConstraint1" -p "Beefy_lT
 		-1.1657341758564144e-15 ;
 	setAttr ".tg[0].tor" -type "double3" -1.033680271475643e-14 1.5902773407317587e-14 
 		3.1805546814635176e-15 ;
-	setAttr ".lr" -type "double3" 89.519635689946654 -51.079498866342696 -42.848981551963469 ;
+	setAttr ".lr" -type "double3" 73.783687628405431 -33.799720989922484 -52.296462305008369 ;
 	setAttr ".rst" -type "double3" -2.55351295663786e-15 -1.27675647831893e-15 3.3306690738754696e-16 ;
 	setAttr ".rsrr" -type "double3" 62.891608361883769 -59.384277097951134 -37.710714165392467 ;
 	setAttr ".int" 2;
@@ -3562,7 +3561,7 @@ createNode parentConstraint -n "Beefy_lThumbJ3CG_parentConstraint1" -p "Beefy_lT
 		6.7168492989821971e-15 ;
 	setAttr ".tg[0].tor" -type "double3" -4.7708320221952767e-15 2.0673605429512861e-14 
 		-9.5416640443905519e-15 ;
-	setAttr ".lr" -type "double3" 77.778278563141782 -50.040191202309735 -36.786839734316025 ;
+	setAttr ".lr" -type "double3" 76.498888594791168 6.2755984090248615 -62.99008785272666 ;
 	setAttr ".rst" -type "double3" -9.9920072216264089e-16 -1.609823385706477e-15 1.7763568394002505e-15 ;
 	setAttr ".rsrr" -type "double3" 62.891608361883755 -59.38427709795112 -37.71071416539246 ;
 	setAttr ".int" 2;
@@ -3584,7 +3583,7 @@ createNode orientConstraint -n "Beefy_lWristJG1_orientConstraint1" -p "Beefy_lWr
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
 	setAttr -s 2 ".tg";
-	setAttr ".lr" -type "double3" -78.142629469259731 3.1287679545374658 -1.2836887617450934 ;
+	setAttr ".lr" -type "double3" -55.6996849102147 1.5433852876049209e-06 -22.111445936236379 ;
 	setAttr ".int" 2;
 	setAttr -k on ".w0";
 	setAttr -k on ".w1";
@@ -3639,7 +3638,7 @@ createNode parentConstraint -n "Beefy_lWristJFK_parentConstraint1" -p "Beefy_lWr
 	setAttr ".erp" yes;
 	setAttr ".tg[0].tot" -type "double3" -8.8817841970012523e-16 -8.8817841970012523e-16 
 		1.3877787807814457e-17 ;
-	setAttr ".lr" -type "double3" -78.061144896429482 1.9012109208881633 2.7970761774038411 ;
+	setAttr ".lr" -type "double3" -57.70747469253093 18.553540850302916 -12.246512297466465 ;
 	setAttr ".rst" -type "double3" 4.9824552536010724 6.6631584167480487 0.12015169858932274 ;
 	setAttr ".int" 2;
 	setAttr -k on ".w0";
@@ -3677,7 +3676,7 @@ createNode parentConstraint -n "Beefy_lWristJFKG2_parentConstraint1" -p "Beefy_l
 	setAttr ".erp" yes;
 	setAttr ".tg[0].tot" -type "double3" 1.7345896108255472 8.8817841970012523e-16 2.2343238370581275e-15 ;
 	setAttr ".tg[0].tor" -type "double3" 0 0.01136172233910477 0 ;
-	setAttr ".lr" -type "double3" -66.538148953587836 -110.19159400063424 -6.9790441444701159 ;
+	setAttr ".lr" -type "double3" 11.713799151613996 -51.980976682855406 -100.56627299932691 ;
 	setAttr ".rst" -type "double3" 0 1.7763568394002505e-15 -2.7755575615628914e-17 ;
 	setAttr ".int" 2;
 	setAttr -k on ".w0";
@@ -3731,7 +3730,7 @@ createNode parentConstraint -n "Beefy_lElbowJFK_parentConstraint1" -p "Beefy_lEl
 	setAttr ".erp" yes;
 	setAttr ".tg[0].tot" -type "double3" 4.4408920985006262e-16 0 1.3877787807814457e-17 ;
 	setAttr ".tg[0].tor" -type "double3" 0 -3.4787316828507215e-16 0 ;
-	setAttr ".lr" -type "double3" 0 -118.75519210391811 0 ;
+	setAttr ".lr" -type "double3" 0 -86.221997248213242 0 ;
 	setAttr ".rst" -type "double3" 3.2478656768798815 6.6631584167480478 0.11980773040233207 ;
 	setAttr ".rsrr" -type "double3" 0 3.4476715785395543e-16 0 ;
 	setAttr ".int" 2;
@@ -3770,7 +3769,7 @@ createNode parentConstraint -n "Beefy_lElbowJFKG2_parentConstraint1" -p "Beefy_l
 	setAttr ".erp" yes;
 	setAttr ".tg[0].tot" -type "double3" 1.6076227794507421 3.5527136788005009e-15 -5.5511151231257827e-17 ;
 	setAttr ".tg[0].tor" -type "double3" 0 -0.012259048455706772 -2.2263883933232251e-14 ;
-	setAttr ".lr" -type "double3" 19.605504426131063 19.331200198842037 -65.436617044486454 ;
+	setAttr ".lr" -type "double3" 8.6102531756459975 33.358506709349903 -86.529680169700271 ;
 	setAttr ".rst" -type "double3" 8.8817841970012523e-16 2.6645352591003757e-15 -4.163336342344337e-17 ;
 	setAttr ".rsrr" -type "double3" -3.7727214331115151e-19 9.1677722775908219e-20 3.1805546814635168e-14 ;
 	setAttr ".int" 2;
@@ -3816,7 +3815,7 @@ createNode parentConstraint -n "Beefy_lWristJIKDummy_parentConstraint1" -p "Beef
 	setAttr ".erp" yes;
 	setAttr ".tg[0].tot" -type "double3" -8.8817841970012523e-16 1.7763568394002505e-15 
 		-2.248201624865942e-15 ;
-	setAttr ".lr" -type "double3" -1.6270962561136009 10.704926334098323 -2.1512133185527458 ;
+	setAttr ".lr" -type "double3" -1.3170960280540687 11.075807914659338 -1.7178238728060153 ;
 	setAttr ".rst" -type "double3" 4.9824552536010733 6.6631584167480487 0.12015169858932274 ;
 	setAttr ".int" 2;
 	setAttr -k on ".w0";
@@ -3856,7 +3855,7 @@ createNode parentConstraint -n "Beefy_lWristJIKDummyG2_parentConstraint1" -p "Be
 		0 ;
 	setAttr ".tg[0].tor" -type "double3" -1.987846714998425e-16 0.011361722339104107 
 		4.2385078172802517e-14 ;
-	setAttr ".lr" -type "double3" 1.2205310726406253 -10.697293006897729 2.189277577519249 ;
+	setAttr ".lr" -type "double3" 0.98087979488589028 -11.070767358428297 1.7504074783643018 ;
 	setAttr ".rst" -type "double3" 4.4408920985006262e-16 8.8817841970012523e-16 0 ;
 	setAttr ".rsrr" -type "double3" 0 -6.6623923747453547e-16 0 ;
 	setAttr ".int" 2;
@@ -4049,7 +4048,7 @@ createNode parentConstraint -n "Beefy_lFinger1J2CG_parentConstraint1" -p "Beefy_
 		0 ;
 	setAttr ".tg[0].tor" -type "double3" -4.4139062980501586e-32 -2.0649481146590773e-16 
 		-1.0596269847860524e-14 ;
-	setAttr ".lr" -type "double3" -7.3899888973390624 1.1510943908853093 -5.2991126300599767 ;
+	setAttr ".lr" -type "double3" -20.666848265946463 3.9077992898626159 -21.930089286822941 ;
 	setAttr ".rst" -type "double3" -8.8817841970012523e-16 0 0 ;
 	setAttr ".int" 2;
 	setAttr -k on ".w0";
@@ -4124,7 +4123,7 @@ createNode parentConstraint -n "Beefy_lFinger1J3CG_parentConstraint1" -p "Beefy_
 		-1.1102230246251565e-16 ;
 	setAttr ".tg[0].tor" -type "double3" 2.1213533564993433e-32 3.8214904743406383e-16 
 		-2.1192539695721048e-14 ;
-	setAttr ".lr" -type "double3" -10.076926479774725 2.5031278756889623 -8.9795423670118311 ;
+	setAttr ".lr" -type "double3" -22.211188692591637 -3.0368860287748429 -53.531566343267592 ;
 	setAttr ".rst" -type "double3" -8.8817841970012523e-16 -8.8817841970012523e-16 0 ;
 	setAttr ".int" 2;
 	setAttr -k on ".w0";
@@ -4264,7 +4263,7 @@ createNode parentConstraint -n "Beefy_lFinger2J2CG_parentConstraint1" -p "Beefy_
 	setAttr ".tg[0].tot" -type "double3" 0.27363624480050208 -1.9670618323235477e-15 
 		9.7144514654701197e-17 ;
 	setAttr ".tg[0].tor" -type "double3" 0 1.9107452371703189e-16 -1.0596269847860524e-14 ;
-	setAttr ".lr" -type "double3" 0 0 -5.2380802125447419 ;
+	setAttr ".lr" -type "double3" 0 0 -31.667089376825356 ;
 	setAttr ".rst" -type "double3" -8.8817841970012523e-16 -8.8817841970012523e-16 -1.3877787807814457e-17 ;
 	setAttr ".int" 2;
 	setAttr -k on ".w0";
@@ -4338,7 +4337,7 @@ createNode parentConstraint -n "Beefy_lFinger2J3CG_parentConstraint1" -p "Beefy_
 	setAttr ".tg[0].tot" -type "double3" 0.25348393404183844 6.5059415940266922e-16 
 		0 ;
 	setAttr ".tg[0].tor" -type "double3" 0 1.9107452371703189e-16 -1.0596269847860524e-14 ;
-	setAttr ".lr" -type "double3" 0 0 -5.6269274434696861 ;
+	setAttr ".lr" -type "double3" 0 0 -57.926880198679697 ;
 	setAttr ".rst" -type "double3" -8.8817841970012523e-16 0 -1.3877787807814457e-17 ;
 	setAttr ".int" 2;
 	setAttr -k on ".w0";
@@ -4360,7 +4359,7 @@ createNode parentConstraint -n "Beefy_lPalmCG_parentConstraint1" -p "Beefy_lPalm
 	setAttr ".tg[0].tot" -type "double3" 0.30435833512815158 -8.8817841970012523e-16 
 		-1.3877787807814457e-17 ;
 	setAttr ".tg[0].tor" -type "double3" 0 1.9107452371703194e-16 -1.0596269847860524e-14 ;
-	setAttr ".lr" -type "double3" 26.212392306230146 -69.607446850503152 -177.2350704458197 ;
+	setAttr ".lr" -type "double3" -21.335971882534345 -43.062610866208068 -130.862484317042 ;
 	setAttr ".rst" -type "double3" 4.9824552536010742 6.6631584167480495 0.12015169858932273 ;
 	setAttr ".int" 2;
 	setAttr -k on ".w0";
@@ -5107,7 +5106,7 @@ createNode parentConstraint -n "Beefy_lAnkleIKLockLctr_parentConstraint1" -p "Be
 	setAttr ".tg[0].tot" -type "double3" 1.3322676295501878e-15 0.66673350334153203 
 		-0.61655636599479791 ;
 	setAttr ".tg[0].tor" -type "double3" 45.819717183311809 34.592702256231206 -107.18581315832434 ;
-	setAttr ".lr" -type "double3" 25.572647523629801 -15.289674199868596 -0.19333178103814685 ;
+	setAttr ".lr" -type "double3" 26.038935553986949 -15.287673869970504 -0.31628434802139049 ;
 	setAttr ".rst" -type "double3" 1.8242666453628904 -0.14744945819206318 -0.65779793377723805 ;
 	setAttr ".rsrr" -type "double3" 4.7708320221952744e-15 -4.6346016129526641e-31 1.1131941385122306e-14 ;
 	setAttr ".int" 2;
@@ -5307,7 +5306,7 @@ createNode parentConstraint -n "Beefy_rLegSwitchCG_parentConstraint1" -p "Beefy_
 	setAttr ".erp" yes;
 	setAttr ".tg[0].tot" -type "double3" 0 0 -1.1102230246251565e-16 ;
 	setAttr ".tg[0].tor" -type "double3" -132.76085317769127 -89.999999999980233 0 ;
-	setAttr ".lr" -type "double3" -7.4553054631048209e-05 180.00000045627303 5.2172226172943056e-07 ;
+	setAttr ".lr" -type "double3" -0.0002268518351139449 180.00000126636471 1.2646805738801571e-06 ;
 	setAttr ".rst" -type "double3" 1.1102230246251565e-16 0 -2.7755575615628914e-17 ;
 	setAttr ".rsrr" -type "double3" -2.5444437451708134e-14 -179.99999999999892 -2.793799232197553e-11 ;
 	setAttr ".int" 2;
@@ -6028,7 +6027,7 @@ createNode parentConstraint -n "Beefy_rArmSwitchCG_parentConstraint1" -p "Beefy_
 	setAttr ".tg[0].tot" -type "double3" 0 0 2.7755575615628914e-17 ;
 	setAttr ".tg[0].tor" -type "double3" 5.9245932833433293e-17 -1.987846675914698e-16 
 		2.4344100688546408e-32 ;
-	setAttr ".lr" -type "double3" 101.50027647962257 109.82861835489227 21.562087385311596 ;
+	setAttr ".lr" -type "double3" -34.137943621586345 44.560982940660068 -140.81390041759636 ;
 	setAttr ".rst" -type "double3" 0 0 -1.3877787807814457e-17 ;
 	setAttr ".rsrr" -type "double3" -180 0 0 ;
 	setAttr ".int" 2;
@@ -6382,7 +6381,7 @@ createNode parentConstraint -n "Beefy_rWristFKCG_parentConstraint1" -p "Beefy_rW
 		3.0253577421035516e-15 ;
 	setAttr ".tg[0].tor" -type "double3" 1.3795790113850845e-22 0.011361722339189785 
 		1.3914097077869598e-18 ;
-	setAttr ".lr" -type "double3" 50.270406099400532 -253.47927898458616 -49.161597380962945 ;
+	setAttr ".lr" -type "double3" 75.158071321811633 -248.07995928306923 -33.114274117476441 ;
 	setAttr ".rst" -type "double3" 0 1.7763568394002505e-15 -4.163336342344337e-17 ;
 	setAttr ".rsrr" -type "double3" 180 4.6590156466750734e-18 1.3914096804299828e-18 ;
 	setAttr ".int" 2;
@@ -6484,7 +6483,7 @@ createNode parentConstraint -n "Beefy_rElbowFKCG_parentConstraint1" -p "Beefy_rE
 		-1.3877787807814457e-17 ;
 	setAttr ".tg[0].tor" -type "double3" -1.3974173255476349e-14 -0.023620770794822409 
 		2.896638408031742e-18 ;
-	setAttr ".lr" -type "double3" 13.490421314515192 200.37007240037585 -103.01380642139799 ;
+	setAttr ".lr" -type "double3" 22.392126260340504 198.68885538518848 -114.69323179602029 ;
 	setAttr ".rst" -type "double3" 4.4408920985006262e-16 -1.7763568394002505e-15 -5.5511151231257827e-17 ;
 	setAttr ".rsrr" -type "double3" 180 0.011361722339189789 2.8927101096616997e-18 ;
 	setAttr ".int" 2;
@@ -6699,7 +6698,7 @@ createNode parentConstraint -n "Beefy_rClavicleCG_parentConstraint1" -p "Beefy_r
 	setAttr ".erp" yes;
 	setAttr ".tg[0].tot" -type "double3" -0.79190493033839449 0.34453912326971814 -4.3021142204224816e-16 ;
 	setAttr ".tg[0].tor" -type "double3" -180 0 27.316466023052111 ;
-	setAttr ".lr" -type "double3" 174.55972403060912 3.3491123950563928 27.746985049473277 ;
+	setAttr ".lr" -type "double3" -179.63643472252764 0.45782385845450457 27.131482009144488 ;
 	setAttr ".rst" -type "double3" -4.4408920985006262e-16 1.7763568394002505e-15 0 ;
 	setAttr ".rsrr" -type "double3" 180 3.5311250384401269e-31 27.316466023052108 ;
 	setAttr ".int" 2;
@@ -6736,7 +6735,7 @@ createNode parentConstraint -n "Beefy_rArmIKFKG_parentConstraint1" -p "Beefy_rAr
 		-1.3877787807814457e-17 ;
 	setAttr ".tg[0].tor" -type "double3" -5.8842255365392654e-15 7.1986740070779379e-16 
 		-9.5416640443905519e-15 ;
-	setAttr ".lr" -type "double3" 174.55972403060903 3.3491123950564017 27.74698504947326 ;
+	setAttr ".lr" -type "double3" -179.6364347225277 0.45782385845452017 27.131482009144499 ;
 	setAttr ".rst" -type "double3" -0.79190493033839404 7.101327105820423 0.12015169858932426 ;
 	setAttr ".rsrr" -type "double3" 180.00000000000003 4.8522145422174083e-15 27.316466023052108 ;
 	setAttr ".int" 2;
@@ -6765,7 +6764,7 @@ createNode parentConstraint -n "Beefy_rShoulderJFK_parentConstraint1" -p "Beefy_
 	setAttr ".tg[0].tot" -type "double3" 4.4408920985006262e-16 0 1.3877787807814457e-17 ;
 	setAttr ".tg[0].tor" -type "double3" 2.1926069432045889e-14 -7.0304546108326889e-15 
 		-1.9077157192130598e-14 ;
-	setAttr ".lr" -type "double3" 14.651307661499983 26.689131783517976 -75.926388090458047 ;
+	setAttr ".lr" -type "double3" 21.806009588223407 18.839970861316473 -65.673344953370773 ;
 	setAttr ".rst" -type "double3" -0.95481368283298762 -1.7763568394002505e-15 -5.4123372450476381e-16 ;
 	setAttr ".rsrr" -type "double3" 0 6.44235094826593e-15 0 ;
 	setAttr ".int" 2;
@@ -6774,7 +6773,7 @@ createNode joint -n "Beefy_rShoulderJIK" -p "Beefy_rArmIKFKG";
 	rename -uid "7E7FA7BD-4C4F-CF29-A00C-7C909BDDA8A9";
 	setAttr ".v" no;
 	setAttr ".t" -type "double3" -0.95481368283298851 -8.8817841970012523e-16 -5.4123372450476381e-16 ;
-	setAttr ".r" -type "double3" 7.9400999031700321 -0.069459137105201504 3.4385363311634687 ;
+	setAttr ".r" -type "double3" 0.81138482930754097 0.97264078197967097 1.4933947736089432 ;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jo" -type "double3" 0 0.012259048455641051 27.316466023052094 ;
@@ -6812,7 +6811,7 @@ createNode parentConstraint -n "Beefy_rWristJIK_parentConstraint1" -p "Beefy_rWr
 		5.9748039848983581e-13 ;
 	setAttr ".tg[0].tor" -type "double3" 2.2005852169819694e-14 0.011086079752768974 
 		-2.2263882770244605e-14 ;
-	setAttr ".lr" -type "double3" -1.5632207134829796 0.1602091175081849 -2.8612804786380077 ;
+	setAttr ".lr" -type "double3" -0.8973119075323378 -0.40896269187818696 -1.6811623870483789 ;
 	setAttr ".rst" -type "double3" -1.7345896108255441 8.8817841970012523e-16 2.7755575615628914e-17 ;
 	setAttr ".int" 2;
 	setAttr -k on ".w0";
@@ -6885,14 +6884,14 @@ createNode joint -n "Beefy_rHipJIK" -p "Beefy_rLegIKFKG";
 	rename -uid "7ECE5CDE-4242-08C2-0F69-BF90377D19F1";
 	setAttr ".v" no;
 	setAttr ".t" -type "double3" -0.59162528162515238 -0.4517924154008357 -1.5612511283791264e-17 ;
-	setAttr ".r" -type "double3" -0.11172497473780919 -2.5995855543539226 15.015730456815101 ;
+	setAttr ".r" -type "double3" 0.039711869476242778 -2.5888631848681802 11.407973124054099 ;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jo" -type "double3" -89.907956622581622 0.01234093319335125 89.988833703038495 ;
 createNode joint -n "Beefy_rKneeJIK" -p "Beefy_rHipJIK";
 	rename -uid "85AB7A88-4B31-907D-FF48-9BA11AF28E53";
 	setAttr ".t" -type "double3" -1.3621744488908334 2.9159617428997642e-16 -2.2204460492503131e-16 ;
-	setAttr ".r" -type "double3" -1.3258883714666747e-19 0.0004423393563385505 -30.588590906530236 ;
+	setAttr ".r" -type "double3" -9.9076356534381023e-20 0.00033053590876061436 -23.109929049023382 ;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jo" -type "double3" 0.028214605244744572 0.0037208260422308959 -5.5214750063007658 ;
@@ -6900,14 +6899,14 @@ createNode joint -n "Beefy_rKneeJIK" -p "Beefy_rHipJIK";
 createNode joint -n "Beefy_rAnkleJIK" -p "Beefy_rKneeJIK";
 	rename -uid "0B6F9C92-4880-4633-D412-6DA22371CCF9";
 	setAttr ".t" -type "double3" -1.308413242935859 6.3837823915946501e-16 0 ;
-	setAttr ".r" -type "double3" -0.35692183631201158 0.84328172940033519 15.777996247699134 ;
+	setAttr ".r" -type "double3" -0.34573238346891449 0.83288633619066776 11.903400642312464 ;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jo" -type "double3" -0.096729489834627813 0.072858714300133617 48.269937611469601 ;
 createNode joint -n "Beefy_rBallJIK" -p "Beefy_rAnkleJIK";
 	rename -uid "4D1A72C2-41FD-04F1-200A-18905DD3CE0C";
 	setAttr ".t" -type "double3" -0.90811635649116274 2.7755575615628914e-16 -1.1102230246251565e-16 ;
-	setAttr ".r" -type "double3" 4.8171505672436157e-07 -4.5484646619495197e-23 -1.9361522462425286e-20 ;
+	setAttr ".r" -type "double3" 1.4038941901765017e-06 -1.325584730968457e-22 -5.6426571100595468e-20 ;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jo" -type "double3" 0 0 47.239146822308712 ;
@@ -6959,7 +6958,7 @@ createNode parentConstraint -n "Beefy_rWristJG2_parentConstraint1" -p "Beefy_rWr
 	setAttr ".tg[0].tot" -type "double3" -8.8817841970012523e-16 -8.8817841970012523e-16 
 		1.3877787807814457e-17 ;
 	setAttr ".tg[0].tor" -type "double3" 180 0.01136172233918915 -4.0598562131239055e-18 ;
-	setAttr ".lr" -type "double3" -129.72961250188609 -253.47927459905722 -49.161613757390462 ;
+	setAttr ".lr" -type "double3" -104.84192146075519 -248.07996077094893 -33.114262934820324 ;
 	setAttr ".rst" -type "double3" -3.2478656768798873 6.663158416748046 0.11980773040233474 ;
 	setAttr ".rsrr" -type "double3" -1.6060969054002533e-22 -1.3977046940025219e-16 
 		1.5013004337235387e-18 ;
@@ -7082,7 +7081,7 @@ createNode parentConstraint -n "Beefy_rThumbJ3_parentConstraint1" -p "Beefy_rThu
 		-2.6645352591003757e-15 ;
 	setAttr ".tg[0].tor" -type "double3" 29.251569998502013 -4.7708320221952744e-15 
 		179.99999999999926 ;
-	setAttr ".lr" -type "double3" -1.7811106216195707e-13 -3.6399440802777953e-13 4.4099511163722732e-14 ;
+	setAttr ".lr" -type "double3" -2.035554996136652e-13 -3.6399440802777988e-13 4.4099511163722896e-14 ;
 	setAttr ".rst" -type "double3" 0.26034945122721298 8.8817841970012523e-16 -4.4408920985006262e-15 ;
 	setAttr ".rsrr" -type "double3" -5.9256917090799616e-29 -3.6399440802777761e-13 
 		1.8655073712013499e-14 ;
@@ -7130,7 +7129,7 @@ createNode parentConstraint -n "Beefy_rThumbJ1_parentConstraint1" -p "Beefy_rThu
 	setAttr ".tg[0].tot" -type "double3" 7.7715611723760958e-16 -3.9968028886505635e-15 
 		8.8817841970012523e-16 ;
 	setAttr ".tg[0].tor" -type "double3" 29.251569998502003 1.5902773407317584e-15 179.99999999999926 ;
-	setAttr ".lr" -type "double3" -33.604361557202871 -9.6443139739433477 -42.846556799425642 ;
+	setAttr ".lr" -type "double3" -33.604361557202864 -9.6443139739433423 -42.846556799425642 ;
 	setAttr ".rst" -type "double3" -0.38630083133979554 0.013712490519716347 -0.29295910316035245 ;
 	setAttr ".rsrr" -type "double3" 9.5416640443905487e-15 2.5444437451708128e-14 2.3854160110976392e-15 ;
 	setAttr ".int" 2;
@@ -7202,7 +7201,7 @@ createNode parentConstraint -n "Beefy_rFinger1J3_parentConstraint1" -p "Beefy_rF
 	setAttr ".tg[0].tot" -type "double3" -8.8817841970012523e-16 -2.6645352591003757e-15 
 		-3.3306690738754696e-16 ;
 	setAttr ".tg[0].tor" -type "double3" 180 -3.975693351829396e-16 4.868820137709281e-32 ;
-	setAttr ".lr" -type "double3" -6.1341309674388092e-14 2.0047305948009645e-14 20.255479619876986 ;
+	setAttr ".lr" -type "double3" -4.3392572334392745e-16 -2.4292323442482946e-15 20.255479619876986 ;
 	setAttr ".rst" -type "double3" -0.2753156040303919 1.7763568394002505e-15 0 ;
 	setAttr ".int" 2;
 	setAttr -k on ".w0";
@@ -7223,7 +7222,7 @@ createNode parentConstraint -n "Beefy_rFinger1J2_parentConstraint1" -p "Beefy_rF
 	setAttr ".erp" yes;
 	setAttr ".tg[0].tot" -type "double3" 0 -2.6645352591003757e-15 -2.2204460492503131e-16 ;
 	setAttr ".tg[0].tor" -type "double3" 180 0 0 ;
-	setAttr ".lr" -type "double3" -6.1341309674388092e-14 2.0047305948009645e-14 20.255479619876986 ;
+	setAttr ".lr" -type "double3" 2.3436982676987207e-14 -1.1238269146128968e-14 20.255479619876986 ;
 	setAttr ".rst" -type "double3" -0.26523944865105964 -8.8817841970012523e-16 0 ;
 	setAttr ".int" 2;
 	setAttr -k on ".w0";
@@ -7243,7 +7242,7 @@ createNode parentConstraint -n "Beefy_rFinger1J1_parentConstraint1" -p "Beefy_rF
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
 	setAttr ".tg[0].tor" -type "double3" 180 7.7101438744356049e-18 1.0596269847860519e-14 ;
-	setAttr ".lr" -type "double3" -3.5588043118453045 13.761299031067654 32.666328249534935 ;
+	setAttr ".lr" -type "double3" -4.3392572334392745e-16 -2.4292323442482946e-15 20.255479619876986 ;
 	setAttr ".rst" -type "double3" -0.45989622115200568 2.6645352591003757e-15 -0.2307616665417857 ;
 	setAttr ".int" 2;
 	setAttr -k on ".w0";
@@ -7303,6 +7302,7 @@ createNode parentConstraint -n "Beefy_rFinger2J3_parentConstraint1" -p "Beefy_rF
 	setAttr ".tg[0].tot" -type "double3" 1.7763568394002505e-15 -1.7763568394002505e-15 
 		3.2959746043559335e-17 ;
 	setAttr ".tg[0].tor" -type "double3" 180 -2.4848083448933725e-17 3.0430125860683006e-33 ;
+	setAttr ".lr" -type "double3" -1.4033418597069752e-14 0 0 ;
 	setAttr ".rst" -type "double3" -0.25348393404183867 -8.8817841970012523e-16 1.7347234759768071e-18 ;
 	setAttr ".int" 2;
 	setAttr -k on ".w0";
@@ -7323,7 +7323,7 @@ createNode parentConstraint -n "Beefy_rFinger2J2_parentConstraint1" -p "Beefy_rF
 	setAttr ".erp" yes;
 	setAttr ".tg[0].tot" -type "double3" 0 -2.6645352591003757e-15 3.4694469519536142e-17 ;
 	setAttr ".tg[0].tor" -type "double3" 180 0 0 ;
-	setAttr ".lr" -type "double3" 6.5937327102620173 12.596402080132867 26.258682406561793 ;
+	setAttr ".lr" -type "double3" 6.5937327102620742 12.596402080132835 26.2586824065618 ;
 	setAttr ".rst" -type "double3" -0.27363624480050142 -8.8817841970012523e-16 9.3675067702747583e-17 ;
 	setAttr ".int" 2;
 	setAttr -k on ".w0";
@@ -7344,7 +7344,7 @@ createNode parentConstraint -n "Beefy_rFinger2J1_parentConstraint1" -p "Beefy_rF
 	setAttr ".erp" yes;
 	setAttr ".tg[0].tot" -type "double3" 0 0 2.7755575615628914e-17 ;
 	setAttr ".tg[0].tor" -type "double3" 180 7.7101438744355787e-18 1.0596269847860519e-14 ;
-	setAttr ".lr" -type "double3" 6.9153286311527822 10.152542805749132 32.383575804528583 ;
+	setAttr ".lr" -type "double3" 6.5937327102620742 12.596402080132835 26.2586824065618 ;
 	setAttr ".rst" -type "double3" -0.45317878423244906 9.7699626167013776e-15 0.10664412379264833 ;
 	setAttr ".int" 2;
 	setAttr -k on ".w0";
@@ -7514,7 +7514,7 @@ createNode parentConstraint -n "Beefy_rThumbJ2CG_parentConstraint1" -p "Beefy_rT
 		-1.609823385706477e-15 ;
 	setAttr ".tg[0].tor" -type "double3" 1.1927080055488187e-14 -9.5416640443905535e-15 
 		1.272221872585407e-14 ;
-	setAttr ".lr" -type "double3" 121.03253490098348 -21.215695416960084 -67.656263402386415 ;
+	setAttr ".lr" -type "double3" 121.03253490098348 -21.215695416960088 -67.656263402386429 ;
 	setAttr ".rst" -type "double3" 1.1102230246251565e-15 1.8596235662471372e-15 -9.9920072216264089e-16 ;
 	setAttr ".rsrr" -type "double3" 62.891608361883748 -59.38427709795144 -37.71071416539246 ;
 	setAttr ".int" 2;
@@ -7591,7 +7591,7 @@ createNode parentConstraint -n "Beefy_rThumbJ3CG_parentConstraint1" -p "Beefy_rT
 		-8.3266726846886741e-17 ;
 	setAttr ".tg[0].tor" -type "double3" -7.9513867036587919e-16 -3.180554681463516e-15 
 		0 ;
-	setAttr ".lr" -type "double3" 121.21767641592011 9.0933394335605868 -55.488097499880148 ;
+	setAttr ".lr" -type "double3" 121.21767641592012 9.0933394335605744 -55.488097499880134 ;
 	setAttr ".rst" -type "double3" -1.5543122344752192e-15 1.6375789613221059e-15 -3.3306690738754696e-16 ;
 	setAttr ".rsrr" -type "double3" 62.891608361883748 -59.38427709795144 -37.71071416539246 ;
 	setAttr ".int" 2;
@@ -7613,7 +7613,7 @@ createNode orientConstraint -n "Beefy_rWristJG1_orientConstraint1" -p "Beefy_rWr
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
 	setAttr -s 2 ".tg";
-	setAttr ".lr" -type "double3" 164.12574008529933 20.402212539009227 4.9879770625753057 ;
+	setAttr ".lr" -type "double3" -169.52379351810711 42.202313121008793 8.9249026525865549 ;
 	setAttr ".rsrr" -type "double3" -180 7.765026077791789e-19 6.7882659998111153e-19 ;
 	setAttr ".int" 2;
 	setAttr -k on ".w0";
@@ -7670,7 +7670,7 @@ createNode parentConstraint -n "Beefy_rWristJFK_parentConstraint1" -p "Beefy_rWr
 	setAttr ".erp" yes;
 	setAttr ".tg[0].tot" -type "double3" 0 0 -1.3877787807814457e-17 ;
 	setAttr ".tg[0].tor" -type "double3" 1.4033418597069752e-14 0 0 ;
-	setAttr ".lr" -type "double3" -15.103226757249159 -18.380914186614437 -10.289598658549583 ;
+	setAttr ".lr" -type "double3" 7.7448563312377683 -42.930461908495843 -1.8274717796842039 ;
 	setAttr ".rst" -type "double3" -4.9824552536010778 6.6631584167480469 0.12015169858932796 ;
 	setAttr ".rsrr" -type "double3" -1.4033418597069752e-14 0 0 ;
 	setAttr ".int" 2;
@@ -7710,7 +7710,7 @@ createNode parentConstraint -n "Beefy_rWristJFKG2_parentConstraint1" -p "Beefy_r
 	setAttr ".tg[0].tot" -type "double3" -1.7345896108255419 -1.7763568394002505e-15 
 		2.9976021664879227e-15 ;
 	setAttr ".tg[0].tor" -type "double3" 180 0.011361722339189017 -1.3914097077868658e-18 ;
-	setAttr ".lr" -type "double3" -129.72959390059953 -253.47927898458616 -49.161597380963052 ;
+	setAttr ".lr" -type "double3" -104.84192867818834 -248.07995928306923 -33.114274117476334 ;
 	setAttr ".rst" -type "double3" 0 8.8817841970012523e-16 -2.7755575615628914e-17 ;
 	setAttr ".rsrr" -type "double3" -1.3795789703234802e-22 1.5530052155583578e-18 -1.3914096804298886e-18 ;
 	setAttr ".int" 2;
@@ -7766,7 +7766,7 @@ createNode parentConstraint -n "Beefy_rElbowJFK_parentConstraint1" -p "Beefy_rEl
 	setAttr ".tg[0].tot" -type "double3" 0 0 1.3877787807814457e-17 ;
 	setAttr ".tg[0].tor" -type "double3" 1.4033418597069752e-14 7.6718457648582872e-16 
 		9.3623090618798292e-32 ;
-	setAttr ".lr" -type "double3" 7.6333312355124402e-14 -100.17530975982558 -7.6333312355124402e-14 ;
+	setAttr ".lr" -type "double3" 5.0888874903416268e-14 -104.22132619262781 -5.0888874903416268e-14 ;
 	setAttr ".rst" -type "double3" -3.2478656768798864 6.663158416748046 0.11980773040233471 ;
 	setAttr ".rsrr" -type "double3" -1.4033418597069755e-14 -7.7029058691694544e-16 
 		9.4505808382884941e-32 ;
@@ -7807,7 +7807,7 @@ createNode parentConstraint -n "Beefy_rElbowJFKG2_parentConstraint1" -p "Beefy_r
 	setAttr ".tg[0].tot" -type "double3" -1.6076227794507407 8.8817841970012523e-16 
 		-1.3877787807814457e-17 ;
 	setAttr ".tg[0].tor" -type "double3" 180 -0.012259048455632618 6.3611093629270272e-15 ;
-	setAttr ".lr" -type "double3" 13.491405774969948 -20.381120617916828 76.983366073325598 ;
+	setAttr ".lr" -type "double3" 22.393590815172015 -18.699360360088512 65.302198832275877 ;
 	setAttr ".rst" -type "double3" 0 1.7763568394002505e-15 1.3877787807814457e-17 ;
 	setAttr ".rsrr" -type "double3" -7.8255656644408351e-16 -5.235887461698698e-15 1.2722218725854067e-14 ;
 	setAttr ".int" 2;
@@ -7854,7 +7854,7 @@ createNode parentConstraint -n "Beefy_rWristJIKDummy_parentConstraint1" -p "Beef
 	setAttr ".erp" yes;
 	setAttr ".tg[0].tot" -type "double3" -3.5527136788005009e-15 8.8817841970012523e-16 
 		-2.9837243786801082e-15 ;
-	setAttr ".lr" -type "double3" -1.5632207134829934 0.14912303775540503 -2.8612804786380082 ;
+	setAttr ".lr" -type "double3" -0.89731190753234868 -0.42004877163096738 -1.6811623870483803 ;
 	setAttr ".rst" -type "double3" -4.9824552536010778 6.663158416748046 0.12015169858932798 ;
 	setAttr ".int" 2;
 	setAttr -k on ".w0";
@@ -7893,7 +7893,7 @@ createNode parentConstraint -n "Beefy_rWristJIKDummyG2_parentConstraint1" -p "Be
 	setAttr ".tg[0].tot" -type "double3" -8.8817841970012523e-16 8.8817841970012523e-16 
 		-1.3877787807814457e-17 ;
 	setAttr ".tg[0].tor" -type "double3" 180 0.011361722339188354 -3.2462433809257343e-18 ;
-	setAttr ".lr" -type "double3" 1.5557767712953445 0.14893712847680363 -2.861290153696181 ;
+	setAttr ".lr" -type "double3" 0.90963535467615586 -0.41986796248064773 -1.6812075408438432 ;
 	setAttr ".rst" -type "double3" -8.8817841970012523e-16 0 0 ;
 	setAttr ".rsrr" -type "double3" -1.6060969054002505e-22 6.6779224269009382e-16 1.5013004337236363e-18 ;
 	setAttr ".int" 2;
@@ -8084,7 +8084,7 @@ createNode parentConstraint -n "Beefy_rFinger1J2CG_parentConstraint1" -p "Beefy_
 		1.6653345369377348e-16 ;
 	setAttr ".tg[0].tor" -type "double3" -1.987846675914698e-16 -1.987846675914698e-16 
 		0 ;
-	setAttr ".lr" -type "double3" -3.5588043118453037 -13.761299031067658 -32.666328249534935 ;
+	setAttr ".lr" -type "double3" 0 0 -20.255479619876986 ;
 	setAttr ".rst" -type "double3" 4.9824552536010769 -6.6631584167480415 -0.58167503167289336 ;
 	setAttr ".int" 2;
 	setAttr -k on ".w0";
@@ -8159,7 +8159,7 @@ createNode parentConstraint -n "Beefy_rFinger1J3CG_parentConstraint1" -p "Beefy_
 		-5.5511151231257827e-17 ;
 	setAttr ".tg[0].tor" -type "double3" -1.987846675914698e-16 -1.987846675914698e-16 
 		-4.9004204006332748e-48 ;
-	setAttr ".lr" -type "double3" 1.5240353288590232 -14.125100575742531 -53.540215238057534 ;
+	setAttr ".lr" -type "double3" 0 0 -40.510959239753973 ;
 	setAttr ".rst" -type "double3" 4.9824552536010769 -6.6631584167480433 -0.58167503167289314 ;
 	setAttr ".int" 2;
 	setAttr -k on ".w0";
@@ -8299,7 +8299,7 @@ createNode parentConstraint -n "Beefy_rFinger2J2CG_parentConstraint1" -p "Beefy_
 		-9.7144514654701197e-17 ;
 	setAttr ".tg[0].tor" -type "double3" -4.9696166897867449e-17 -1.987846675914698e-16 
 		-4.9004204006332748e-48 ;
-	setAttr ".lr" -type "double3" 6.9153286311527822 -10.152542805749135 -32.383575804528583 ;
+	setAttr ".lr" -type "double3" 6.593732710262076 -12.596402080132838 -26.2586824065618 ;
 	setAttr ".rst" -type "double3" 4.9824552536010778 -6.6631584167480273 0.093136548995974372 ;
 	setAttr ".int" 2;
 	setAttr -k on ".w0";
@@ -8373,7 +8373,7 @@ createNode parentConstraint -n "Beefy_rFinger2J3CG_parentConstraint1" -p "Beefy_
 	setAttr ".tg[0].tot" -type "double3" -0.25348393404184044 0 1.7347234759768071e-18 ;
 	setAttr ".tg[0].tor" -type "double3" -4.9696166897867449e-17 -1.987846675914698e-16 
 		0 ;
-	setAttr ".lr" -type "double3" 17.794016887701019 -18.433713191936842 -61.035998666244275 ;
+	setAttr ".lr" -type "double3" 18.75218808466796 -20.726528522510545 -55.295722949189177 ;
 	setAttr ".rst" -type "double3" 4.982455253601076 -6.6631584167480273 0.093136548995974372 ;
 	setAttr ".int" 2;
 	setAttr -k on ".w0";
@@ -8396,7 +8396,7 @@ createNode parentConstraint -n "Beefy_rPalmCG_parentConstraint1" -p "Beefy_rPalm
 		0 ;
 	setAttr ".tg[0].tor" -type "double3" 5.9245932833433293e-17 -1.987846675914698e-16 
 		2.4344100688546408e-32 ;
-	setAttr ".lr" -type "double3" 101.50027647962257 109.82861835489227 21.562087385311596 ;
+	setAttr ".lr" -type "double3" -34.137943621586345 44.560982940660068 -140.81390041759636 ;
 	setAttr ".rst" -type "double3" -4.9824552536010778 6.6631584167480451 0.12015169858932799 ;
 	setAttr ".rsrr" -type "double3" -180 0 0 ;
 	setAttr ".int" 2;
@@ -9157,7 +9157,7 @@ createNode parentConstraint -n "Beefy_rAnkleIKLockLctr_parentConstraint1" -p "Be
 	setAttr ".tg[0].tot" -type "double3" 1.1102230246251565e-16 0.66673350334165737 
 		-0.61655636599466312 ;
 	setAttr ".tg[0].tor" -type "double3" 42.053585088237256 34.592702256231199 -72.814186841675664 ;
-	setAttr ".lr" -type "double3" 9.3517903102430218 10.689792158919451 10.882865526586388 ;
+	setAttr ".lr" -type "double3" 10.12512718096125 10.542673243755326 11.025339448091158 ;
 	setAttr ".rst" -type "double3" 1.82426664536289 -0.65187309528528203 -0.17175835364233188 ;
 	setAttr ".rsrr" -type "double3" -1.1927080055488186e-14 -4.3449390121431231e-31 
 		-4.1744780194208644e-15 ;
@@ -9714,7 +9714,7 @@ createNode parentConstraint -n "Beefy_lLowerArmMidClstr_parentConstraint1" -p "B
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" 74.418762932423505 -69.803879458717503 172.99075019688257 ;
+	setAttr ".lr" -type "double3" -16.135231644061548 -51.992108081330088 -100.57001528265675 ;
 	setAttr ".rst" -type "double3" -1.5987211554602254e-14 -8.8817841970012523e-16 3.9135361618036768e-15 ;
 	setAttr ".rsrr" -type "double3" 0 -0.017042583536212665 0 ;
 	setAttr ".int" 2;
@@ -9744,7 +9744,7 @@ createNode parentConstraint -n "Beefy_lUpperArmMidClstr_parentConstraint1" -p "B
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" 19.60694854918043 19.342752652261062 -65.432248451743007 ;
+	setAttr ".lr" -type "double3" 8.6114622559385499 33.370629144918738 -86.527479774773639 ;
 	setAttr ".rst" -type "double3" -0.0058874688606533887 -0.090339065855390643 -5.15525420413665e-06 ;
 	setAttr ".rsrr" -type "double3" 0.0020552661759864559 0.017745271409326243 6.6065896567473192 ;
 	setAttr ".int" 2;
@@ -10400,7 +10400,7 @@ createNode parentConstraint -n "Beefy_rLowerArmMidClstr_parentConstraint1" -p "B
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" -137.63778778076355 73.486539444796307 130.86913676471875 ;
+	setAttr ".lr" -type "double3" -99.577695094031682 68.082871543933052 146.91517787302408 ;
 	setAttr ".rst" -type "double3" 1.9852033794620638e-08 -6.2172489379008766e-15 -9.2783525975970171e-05 ;
 	setAttr ".rsrr" -type "double3" -179.99999999999994 0.02317210661588593 0 ;
 	setAttr ".int" 2;
@@ -10430,7 +10430,7 @@ createNode parentConstraint -n "Beefy_rUpperArmMidClstr_parentConstraint1" -p "B
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" -166.50753282901002 -20.393040109928414 76.980321833357877 ;
+	setAttr ".lr" -type "double3" -157.60482889339778 -18.710695105596077 65.29727244492301 ;
 	setAttr ".rst" -type "double3" 0.005887450179003384 -0.090339065864363022 8.2520403305294532e-05 ;
 	setAttr ".rsrr" -type "double3" -179.99860187957282 -0.012071442155999526 -6.6065895159984009 ;
 	setAttr ".int" 2;
@@ -11086,7 +11086,7 @@ createNode parentConstraint -n "Beefy_lLowerLegMidClstr_parentConstraint1" -p "B
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" 81.126901413236709 17.459939464596268 -84.796484935313558 ;
+	setAttr ".lr" -type "double3" 81.529709128041958 13.594525012023569 -83.725570300130357 ;
 	setAttr ".rst" -type "double3" 4.4523886252645362e-05 9.8550025917631956e-09 3.5231108033273451e-05 ;
 	setAttr ".rsrr" -type "double3" 90.113604443580627 8.2544446045873716 -89.968857346717414 ;
 	setAttr ".int" 2;
@@ -11116,7 +11116,7 @@ createNode parentConstraint -n "Beefy_lUpperLegMidClstr_parentConstraint1" -p "B
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" 72.974388437955682 -15.193757283286054 -74.913419911707678 ;
+	setAttr ".lr" -type "double3" 73.393512609013129 -11.517038750257619 -76.289483661708815 ;
 	setAttr ".rst" -type "double3" -4.7706911022404874e-05 -1.0798338667683538e-08 -3.7434710002169316e-05 ;
 	setAttr ".rsrr" -type "double3" 90.079746428571738 -0.015743536549002082 -89.986580459498299 ;
 	setAttr ".int" 2;
@@ -11771,7 +11771,7 @@ createNode parentConstraint -n "Beefy_rLowerLegMidClstr_parentConstraint1" -p "B
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" -89.452089824775172 -21.289822342327057 90.026186317857707 ;
+	setAttr ".lr" -type "double3" -89.484410163181849 -17.415761063150175 90.094968563957252 ;
 	setAttr ".rst" -type "double3" -4.3364732366768521e-05 9.5433743130257653e-09 3.5230259667479169e-05 ;
 	setAttr ".rsrr" -type "double3" -89.886346396992934 -8.2544445198659062 89.968755134494629 ;
 	setAttr ".int" 2;
@@ -11801,7 +11801,7 @@ createNode parentConstraint -n "Beefy_rUpperLegMidClstr_parentConstraint1" -p "B
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" -89.041702897607934 14.81498372785806 90.65167954987929 ;
+	setAttr ".lr" -type "double3" -89.070348448732275 11.211634751923294 90.577426321625751 ;
 	setAttr ".rst" -type "double3" 4.6500228195300863e-05 -1.0464317412584023e-08 -3.7433743317302016e-05 ;
 	setAttr ".rsrr" -type "double3" -89.916033569831214 0.015743625704975266 89.986478930850183 ;
 	setAttr ".int" 2;
@@ -12413,7 +12413,7 @@ createNode parentConstraint -n "Beefy_lWristTwistLctr_parentConstraint1" -p "Bee
 	setAttr ".tg[0].tot" -type "double3" 8.8817841970012523e-16 0 -1.3877787807814457e-17 ;
 	setAttr ".tg[0].tor" -type "double3" -1.0606766782496726e-32 -3.4948105570398437e-16 
 		1.0596269847860519e-14 ;
-	setAttr ".lr" -type "double3" -78.142884385498675 3.1401268253662913 -1.2837027003468955 ;
+	setAttr ".lr" -type "double3" -55.703961568755915 0.0105276502837898 -22.111446329195225 ;
 	setAttr ".rst" -type "double3" 1.7345896108255467 -3.5527136788005009e-15 2.2620794126737565e-15 ;
 	setAttr ".rsrr" -type "double3" 0 0.011361722339104707 0 ;
 	setAttr ".int" 2;
@@ -12433,7 +12433,7 @@ createNode parentConstraint -n "Beefy_lWristAimLctr_parentConstraint1" -p "Beefy
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" -66.509794003916952 -110.19612254825425 -7.0092513089717396 ;
+	setAttr ".lr" -type "double3" 11.716750537935205 -51.992103585830911 -100.57001778625009 ;
 	setAttr ".rst" -type "double3" 3.2478656768798819 6.6631584167480478 0.11980773040233203 ;
 	setAttr ".rsrr" -type "double3" 0 -0.011361722339104702 0 ;
 	setAttr ".int" 2;
@@ -12461,7 +12461,7 @@ createNode parentConstraint -n "Beefy_lElbowTwist75Lctr_parentConstraint1" -p "B
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
 	setAttr -s 2 ".tg";
-	setAttr ".lr" -type "double3" 29.474061646817226 -49.94616449986578 -95.554980412637903 ;
+	setAttr ".lr" -type "double3" 7.650491526233111 -20.068473946436637 -93.928295695910776 ;
 	setAttr ".rst" -type "double3" 3.2478656768798819 6.6631584167480478 0.11980773040233203 ;
 	setAttr ".rsrr" -type "double3" 0 -0.0056808611695523502 0 ;
 	setAttr ".int" 2;
@@ -12490,7 +12490,7 @@ createNode parentConstraint -n "Beefy_lElbowTwist50Lctr_parentConstraint1" -p "B
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
 	setAttr -s 2 ".tg";
-	setAttr ".lr" -type "double3" 42.512767160850451 -62.059812485228619 -111.16472569395044 ;
+	setAttr ".lr" -type "double3" 8.3659763511649103 -30.744749790002686 -95.588612231782804 ;
 	setAttr ".rst" -type "double3" 3.2478656768798819 6.6631584167480478 0.11980773040233203 ;
 	setAttr ".rsrr" -type "double3" 0 -0.0056808611695523502 0 ;
 	setAttr ".int" 2;
@@ -12519,7 +12519,7 @@ createNode parentConstraint -n "Beefy_lElbowTwist25Lctr_parentConstraint1" -p "B
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
 	setAttr -s 2 ".tg";
-	setAttr ".lr" -type "double3" 71.250801101461661 -70.465899467369212 -142.3538417901911 ;
+	setAttr ".lr" -type "double3" 9.5954343485035931 -41.39455422217339 -97.667638664753454 ;
 	setAttr ".rst" -type "double3" 3.2478656768798819 6.6631584167480478 0.11980773040233203 ;
 	setAttr ".rsrr" -type "double3" 0 -0.0056808611695523502 0 ;
 	setAttr ".int" 2;
@@ -12596,7 +12596,7 @@ createNode parentConstraint -n "Beefy_rWristTwistLctr_parentConstraint1" -p "Bee
 		2.7755575615628914e-17 ;
 	setAttr ".tg[0].tor" -type "double3" -1.3914926731402885e-14 2.267387614715177e-16 
 		-2.119253927904733e-14 ;
-	setAttr ".lr" -type "double3" -15.875313819383935 -20.390893840744596 -4.9876097602856273 ;
+	setAttr ".lr" -type "double3" 10.473827438228211 -42.191088935799371 -8.9233047014447031 ;
 	setAttr ".rst" -type "double3" -1.7345896108255414 -2.6645352591003757e-15 3.0114799542957371e-15 ;
 	setAttr ".rsrr" -type "double3" 0 0.011361722339188998 0 ;
 	setAttr ".int" 2;
@@ -12616,7 +12616,7 @@ createNode parentConstraint -n "Beefy_rWristAimLctr_parentConstraint1" -p "Beefy
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" 50.299860339268072 -253.48653437131489 -49.13087237151742 ;
+	setAttr ".lr" -type "double3" 75.185374881013331 -248.0828684950321 -33.084839744190255 ;
 	setAttr ".rst" -type "double3" -3.2478656768798859 6.6631584167480442 0.11980773040233472 ;
 	setAttr ".rsrr" -type "double3" 180 0.011361722339188994 2.8927101096616049e-18 ;
 	setAttr ".int" 2;
@@ -12644,7 +12644,7 @@ createNode parentConstraint -n "Beefy_rElbowTwist75Lctr_parentConstraint1" -p "B
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
 	setAttr -s 2 ".tg";
-	setAttr ".lr" -type "double3" -161.3818612970766 -46.764007995995271 67.969720597578117 ;
+	setAttr ".lr" -type "double3" -151.32719888982902 -41.228420947317495 53.007288714111127 ;
 	setAttr ".rst" -type "double3" -3.2478656768798859 6.6631584167480442 0.11980773040233472 ;
 	setAttr ".rsrr" -type "double3" -3.6436541704648368e-14 0.0065781873302452097 179.99999999987392 ;
 	setAttr ".int" 0;
@@ -12673,7 +12673,7 @@ createNode parentConstraint -n "Beefy_rElbowTwist50Lctr_parentConstraint1" -p "B
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
 	setAttr -s 2 ".tg";
-	setAttr ".lr" -type "double3" -159.02373142726171 52.34469104791927 98.644213276407342 ;
+	setAttr ".lr" -type "double3" -143.81461414880528 52.323090619239643 102.89650909196413 ;
 	setAttr ".rst" -type "double3" -3.2478656768798859 6.6631584167480442 0.11980773040233472 ;
 	setAttr ".rsrr" -type "double3" -3.6436541704648368e-14 0.0065781873302452097 179.99999999987392 ;
 	setAttr ".int" 0;
@@ -12702,7 +12702,7 @@ createNode parentConstraint -n "Beefy_rElbowTwist25Lctr_parentConstraint1" -p "B
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
 	setAttr -s 2 ".tg";
-	setAttr ".lr" -type "double3" -13.70819090074079 22.653675396596451 -103.6075540107057 ;
+	setAttr ".lr" -type "double3" -22.24398204907844 17.587230583874863 -114.21737756614802 ;
 	setAttr ".rst" -type "double3" -3.2478656768798859 6.6631584167480442 0.11980773040233472 ;
 	setAttr ".rsrr" -type "double3" -3.6436541704648368e-14 0.0065781873302452097 179.99999999987392 ;
 	setAttr ".int" 0;
@@ -12779,7 +12779,7 @@ createNode parentConstraint -n "Beefy_lAnkleTwistLctr_parentConstraint1" -p "Bee
 		-1.98596694644948e-10 ;
 	setAttr ".tg[0].tor" -type "double3" 1.5957111939161409e-07 1.307706939406753e-07 
 		-42.76082710450445 ;
-	setAttr ".lr" -type "double3" 16.646177077948849 -10.077672360973713 15.229173453589475 ;
+	setAttr ".lr" -type "double3" 16.483015827247989 -9.8959669959287417 11.25907007204674 ;
 	setAttr ".rst" -type "double3" 1.3084138221575217 2.857168471259719e-08 -1.9072188273128177e-11 ;
 	setAttr ".rsrr" -type "double3" -0.11239362744938537 -0.012484522376842491 5.5094207062921097 ;
 	setAttr ".int" 2;
@@ -12799,7 +12799,7 @@ createNode parentConstraint -n "Beefy_lAnkleAimLctr_parentConstraint1" -p "Beefy
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" 72.802694185176577 17.45994100455453 -84.796486397338896 ;
+	setAttr ".lr" -type "double3" 73.287692344184975 13.594524877939637 -83.725569306173099 ;
 	setAttr ".rst" -type "double3" 0.59190158544047922 1.9691029824974573 0.00029944200729071466 ;
 	setAttr ".rsrr" -type "double3" 90.112915078828095 5.5093855832613157 -89.976674728523335 ;
 	setAttr ".int" 2;
@@ -12827,7 +12827,7 @@ createNode parentConstraint -n "Beefy_lKneeTwist75Lctr_parentConstraint1" -p "Be
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
 	setAttr -s 2 ".tg";
-	setAttr ".lr" -type "double3" 73.591621636049538 3.2364195759479344 -80.447805619193616 ;
+	setAttr ".lr" -type "double3" 73.757100036034942 2.193505788513411 -80.330040786242577 ;
 	setAttr ".rst" -type "double3" 0.59190158544047922 1.9691029824974573 0.0002994420072906869 ;
 	setAttr ".rsrr" -type "double3" 90.112444223345094 2.7485216843390941 -89.980552085196166 ;
 	setAttr ".int" 2;
@@ -12856,7 +12856,7 @@ createNode parentConstraint -n "Beefy_lKneeTwist50Lctr_parentConstraint1" -p "Be
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
 	setAttr -s 2 ".tg";
-	setAttr ".lr" -type "double3" 73.453303020504634 7.983556324158859 -81.856863050372425 ;
+	setAttr ".lr" -type "double3" 73.677393123471973 5.9966379408202366 -81.442716567785624 ;
 	setAttr ".rst" -type "double3" 0.59190158544047922 1.9691029824974573 0.0002994420072906869 ;
 	setAttr ".rsrr" -type "double3" 90.112444223345094 2.7485216843390941 -89.980552085196166 ;
 	setAttr ".int" 2;
@@ -12885,7 +12885,7 @@ createNode parentConstraint -n "Beefy_lKneeTwist25Lctr_parentConstraint1" -p "Be
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
 	setAttr -s 2 ".tg";
-	setAttr ".lr" -type "double3" 73.193380982674555 12.725803639246093 -83.299146120823778 ;
+	setAttr ".lr" -type "double3" 73.522074424005069 9.7974895922030942 -82.571048790738558 ;
 	setAttr ".rst" -type "double3" 0.59190158544047922 1.9691029824974573 0.0002994420072906869 ;
 	setAttr ".rsrr" -type "double3" 90.112444223345094 2.7485216843390941 -89.980552085196166 ;
 	setAttr ".int" 2;
@@ -12962,7 +12962,7 @@ createNode parentConstraint -n "Beefy_rAnkleTwistLctr_parentConstraint1" -p "Bee
 		1.2852130470974998e-10 ;
 	setAttr ".tg[0].tor" -type "double3" -1.4493408876881871e-07 -1.4594235010629437e-07 
 		-42.760827094011042 ;
-	setAttr ".lr" -type "double3" -0.95384437187308935 0.39785047582625593 21.286244552736832 ;
+	setAttr ".lr" -type "double3" -0.93972087216294853 0.38970760234312996 17.411585734460331 ;
 	setAttr ".rst" -type "double3" -1.3084138221694235 -2.8334322998979644e-08 -5.1463278083474506e-11 ;
 	setAttr ".rsrr" -type "double3" -0.11239373065319912 -0.012484197080750705 5.5094207008366265 ;
 	setAttr ".int" 2;
@@ -12982,7 +12982,7 @@ createNode parentConstraint -n "Beefy_rAnkleAimLctr_parentConstraint1" -p "Beefy
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" -88.976310906502746 -21.289822730180411 90.026185697821717 ;
+	setAttr ".lr" -type "double3" -89.015149326018587 -17.415761232365991 90.094969111865652 ;
 	setAttr ".rst" -type "double3" -0.59190158572121276 1.9691029824975415 0.00029944213156070794 ;
 	setAttr ".rsrr" -type "double3" -89.887084511571544 -5.5093855782779979 89.9766747377912 ;
 	setAttr ".int" 2;
@@ -13010,7 +13010,7 @@ createNode parentConstraint -n "Beefy_rKneeTwist75Lctr_parentConstraint1" -p "Be
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
 	setAttr -s 2 ".tg";
-	setAttr ".lr" -type "double3" -89.041019599371097 -5.6803650420805463 90.306994691546819 ;
+	setAttr ".lr" -type "double3" -89.057022485706014 -4.6102694213821707 90.316539595721366 ;
 	setAttr ".rst" -type "double3" -0.59190158572121276 1.9691029824975415 0.00029944213156068018 ;
 	setAttr ".rsrr" -type "double3" -89.887550417321805 -2.7485218307647119 89.980755124556893 ;
 	setAttr ".int" 2;
@@ -13039,7 +13039,7 @@ createNode parentConstraint -n "Beefy_rKneeTwist50Lctr_parentConstraint1" -p "Be
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
 	setAttr -s 2 ".tg";
-	setAttr ".lr" -type "double3" -89.028524795372817 -10.883549017312925 90.217154636500993 ;
+	setAttr ".lr" -type "double3" -89.048814465870095 -8.8787829876437829 90.244664953254784 ;
 	setAttr ".rst" -type "double3" -0.59190158572121276 1.9691029824975415 0.00029944213156068018 ;
 	setAttr ".rsrr" -type "double3" -89.887550417321805 -2.7485218307647119 89.980755124556893 ;
 	setAttr ".int" 2;
@@ -13068,7 +13068,7 @@ createNode parentConstraint -n "Beefy_rKneeTwist25Lctr_parentConstraint1" -p "Be
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
 	setAttr -s 2 ".tg";
-	setAttr ".lr" -type "double3" -89.007275288790524 -16.086706674556687 90.124155899332152 ;
+	setAttr ".lr" -type "double3" -89.034992844067943 -13.147282783223089 90.171112741732941 ;
 	setAttr ".rst" -type "double3" -0.59190158572121276 1.9691029824975415 0.00029944213156068018 ;
 	setAttr ".rsrr" -type "double3" -89.887550417321805 -2.7485218307647119 89.980755124556893 ;
 	setAttr ".int" 2;
@@ -13100,7 +13100,7 @@ createNode parentConstraint -n "BeefylElbowCurveLctr_parentConstraint1" -p "Beef
 	setAttr ".erp" yes;
 	setAttr ".tg[0].tot" -type "double3" -1.734589610825545 0 -1.3877787807814457e-17 ;
 	setAttr ".tg[0].tor" -type "double3" 0 -1.9107452371703187e-16 1.0596269847860519e-14 ;
-	setAttr ".lr" -type "double3" 26.212392306230146 -69.607446850503152 -177.2350704458197 ;
+	setAttr ".lr" -type "double3" -21.335971882534345 -43.062610866208068 -130.862484317042 ;
 	setAttr ".rst" -type "double3" 3.2478656427755292 6.663158416748046 0.12015169858932499 ;
 	setAttr ".int" 2;
 	setAttr -k on ".w0";
@@ -13137,7 +13137,7 @@ createNode parentConstraint -n "Beefy_lLowerArmTopClstrG_parentConstraint1" -p "
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" 23.230443859316331 -36.607554309030768 -86.518629180662188 ;
+	setAttr ".lr" -type "double3" 7.2812952272458435 -9.3786905859413459 -92.482047178025098 ;
 	setAttr ".rst" -type "double3" 3.2478656768798819 6.6631584167480478 0.11980773040233203 ;
 	setAttr ".int" 2;
 	setAttr -k on ".w0";
@@ -13228,7 +13228,7 @@ createNode parentConstraint -n "Beefy_lLowerArmTopGuideClstrG_parentConstraint1"
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" 23.230443859316331 -36.607554309030768 -86.518629180662188 ;
+	setAttr ".lr" -type "double3" 7.2812952272458435 -9.3786905859413459 -92.482047178025098 ;
 	setAttr ".rst" -type "double3" 3.2478656768798819 6.6631584167480478 0.11980773040233203 ;
 	setAttr ".int" 2;
 	setAttr -k on ".w0";
@@ -13312,7 +13312,7 @@ createNode parentConstraint -n "Beefy_lShoulderCurveLctr_parentConstraint1" -p "
 		2.7755575615628914e-17 ;
 	setAttr ".tg[0].tor" -type "double3" -6.8978279654240025e-14 -3.5408518914730573e-16 
 		4.0828633256963973e-31 ;
-	setAttr ".lr" -type "double3" -66.509794003916952 -110.19612254825425 -7.0092513089717396 ;
+	setAttr ".lr" -type "double3" 11.716750537935205 -51.992103585830911 -100.57001778625009 ;
 	setAttr ".rst" -type "double3" 1.6402429290371574 6.6631584167480433 0.11948893966972214 ;
 	setAttr ".rsrr" -type "double3" 0 -0.011361722339104702 0 ;
 	setAttr ".int" 2;
@@ -13341,7 +13341,7 @@ createNode parentConstraint -n "Beefy_lElbowTopCurveLctr_parentConstraint1" -p "
 	setAttr ".tg[0].tot" -type "double3" 2.5624364622837272 -1.7763568394002505e-15 
 		-4.3021142204224816e-16 ;
 	setAttr ".tg[0].tor" -type "double3" 0 0 -3.1805546814635168e-15 ;
-	setAttr ".lr" -type "double3" -5.8841787713098297 -2.485477180064624 -26.599022475999199 ;
+	setAttr ".lr" -type "double3" -0.16291337420044272 0.561462078176309 -27.503700820347994 ;
 	setAttr ".rst" -type "double3" 3.0685922805398556 5.9254124266562496 0.12015169858932419 ;
 	setAttr ".rsrr" -type "double3" 0 0 -27.316466023052065 ;
 	setAttr ".int" 2;
@@ -13431,7 +13431,7 @@ createNode parentConstraint -n "Beefy_lUpperArmBtmClstrG_parentConstraint1" -p "
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" 23.230443859316331 -36.607554309030768 -86.518629180662188 ;
+	setAttr ".lr" -type "double3" 7.2812952272458435 -9.3786905859413459 -92.482047178025098 ;
 	setAttr ".rst" -type "double3" 3.2478656768798819 6.6631584167480478 0.11980773040233203 ;
 	setAttr ".int" 2;
 	setAttr -k on ".w0";
@@ -13522,7 +13522,7 @@ createNode parentConstraint -n "Beefy_lUpperArmBtmGuideClstrG_parentConstraint1"
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" 23.230443859316331 -36.607554309030768 -86.518629180662188 ;
+	setAttr ".lr" -type "double3" 7.2812952272458435 -9.3786905859413459 -92.482047178025098 ;
 	setAttr ".rst" -type "double3" 3.2478656768798819 6.6631584167480478 0.11980773040233203 ;
 	setAttr ".int" 2;
 	setAttr -k on ".w0";
@@ -13618,7 +13618,7 @@ createNode orientConstraint -n "Beefy_lElbowCurveCG_orientConstraint1" -p "Beefy
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" 23.230443859316324 -36.607554309030775 -86.51862918066216 ;
+	setAttr ".lr" -type "double3" 7.2812952272458418 -9.3786905859413494 -92.482047178025098 ;
 	setAttr ".rsrr" -type "double3" 0 -4.6590156466750734e-18 0 ;
 	setAttr -k on ".w0";
 createNode transform -n "BeefyrElbowCurveLctr" -p "Beefy_curveNodesG";
@@ -13645,7 +13645,7 @@ createNode parentConstraint -n "BeefyrElbowCurveLctr_parentConstraint1" -p "Beef
 	setAttr ".tg[0].tot" -type "double3" 1.7345896108255445 -2.6645352591003757e-15 
 		1.3877787807814457e-17 ;
 	setAttr ".tg[0].tor" -type "double3" -1.3974172664236321e-14 0 0 ;
-	setAttr ".lr" -type "double3" 101.50027647962257 109.82861835489227 21.562087385311596 ;
+	setAttr ".lr" -type "double3" -34.137943621586345 44.560982940660068 -140.81390041759636 ;
 	setAttr ".rst" -type "double3" -3.2478656427755297 6.6631584167480487 0.12015169858932498 ;
 	setAttr ".rsrr" -type "double3" -180 0 0 ;
 	setAttr ".int" 2;
@@ -13683,7 +13683,7 @@ createNode parentConstraint -n "BeefyrLowerArmTopClstrG_parentConstraint1" -p "B
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" -165.603569309536 28.406016078300546 88.721658720231673 ;
+	setAttr ".lr" -type "double3" -155.47381984339276 29.621787297379541 85.536502423001892 ;
 	setAttr ".rst" -type "double3" -3.2478656768798859 6.6631584167480442 0.11980773040233472 ;
 	setAttr ".rsrr" -type "double3" 179.99999999999997 -0.024518096911265296 -1.3793458444313887e-33 ;
 	setAttr ".int" 2;
@@ -13775,7 +13775,7 @@ createNode parentConstraint -n "BeefyrLowerArmTopGuideClstrG_parentConstraint1" 
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" -165.603569309536 28.406016078300546 88.721658720231673 ;
+	setAttr ".lr" -type "double3" -155.47381984339276 29.621787297379541 85.536502423001892 ;
 	setAttr ".rst" -type "double3" -3.2478656768798859 6.6631584167480442 0.11980773040233472 ;
 	setAttr ".rsrr" -type "double3" 179.99999999999997 -0.024518096911265296 -1.3793458444313887e-33 ;
 	setAttr ".int" 2;
@@ -13858,7 +13858,7 @@ createNode parentConstraint -n "Beefy_rShoulderCurveLctr_parentConstraint1" -p "
 	setAttr ".tg[0].tot" -type "double3" 1.6076227794507405 8.8817841970012523e-16 2.7755575615628914e-17 ;
 	setAttr ".tg[0].tor" -type "double3" -1.6160804007742488e-14 -1.4660369234870904e-15 
 		-4.2385078558094673e-14 ;
-	setAttr ".lr" -type "double3" 50.299860339268072 -253.48653437131489 -49.13087237151742 ;
+	setAttr ".lr" -type "double3" 75.185374881013331 -248.0828684950321 -33.084839744190255 ;
 	setAttr ".rst" -type "double3" -1.6402429290371605 6.6631584167480433 0.1194889396697224 ;
 	setAttr ".rsrr" -type "double3" 180 0.011361722339188994 2.8927101096616049e-18 ;
 	setAttr ".int" 2;
@@ -13887,7 +13887,7 @@ createNode parentConstraint -n "Beefy_rElbowTopCurveLctr_parentConstraint1" -p "
 	setAttr ".erp" yes;
 	setAttr ".tg[0].tot" -type "double3" 0.65280909661775333 0 -5.4123372450476381e-16 ;
 	setAttr ".tg[0].tor" -type "double3" -1.4124500153760508e-30 0 3.1805546814635176e-15 ;
-	setAttr ".lr" -type "double3" 174.55972403060912 3.3491123950563937 27.746985049473277 ;
+	setAttr ".lr" -type "double3" -179.63643472252764 0.45782385845450457 27.131482009144495 ;
 	setAttr ".rst" -type "double3" -0.21189358791412383 7.4009044068398468 0.12015169858932478 ;
 	setAttr ".rsrr" -type "double3" 180 -3.5311250384401269e-31 27.316466023052108 ;
 	setAttr ".int" 2;
@@ -13977,7 +13977,7 @@ createNode parentConstraint -n "Beefy_rUpperArmBtmClstrG_parentConstraint1" -p "
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" -165.603569309536 28.406016078300546 88.721658720231673 ;
+	setAttr ".lr" -type "double3" -155.47381984339276 29.621787297379541 85.536502423001892 ;
 	setAttr ".rst" -type "double3" -3.2478656768798859 6.6631584167480442 0.11980773040233472 ;
 	setAttr ".rsrr" -type "double3" 179.99999999999997 -0.024518096911265296 -1.3793458444313887e-33 ;
 	setAttr ".int" 2;
@@ -14071,7 +14071,7 @@ createNode parentConstraint -n "Beefy_rUpperArmBtmGuideClstrG_parentConstraint1"
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" -165.603569309536 28.406016078300546 88.721658720231673 ;
+	setAttr ".lr" -type "double3" -155.47381984339276 29.621787297379541 85.536502423001892 ;
 	setAttr ".rst" -type "double3" -3.2478656768798859 6.6631584167480442 0.11980773040233472 ;
 	setAttr ".rsrr" -type "double3" 179.99999999999997 -0.024518096911265296 -1.3793458444313887e-33 ;
 	setAttr ".int" 2;
@@ -14168,7 +14168,7 @@ createNode orientConstraint -n "Beefy_rElbowCurveCG_orientConstraint1" -p "Beefy
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" 374.396430690464 -208.40601607830055 -91.278341279768355 ;
+	setAttr ".lr" -type "double3" 384.52618015660727 -209.62178729737954 -94.463497576998108 ;
 	setAttr ".rsrr" -type "double3" 540 -0.024518096911265289 -1.5013005711802545e-18 ;
 	setAttr -k on ".w0";
 createNode transform -n "Beefy_lKneeCurveLctr" -p "Beefy_curveNodesG";
@@ -14195,7 +14195,7 @@ createNode parentConstraint -n "Beefy_lKneeCurveLctr_parentConstraint1" -p "Beef
 	setAttr ".tg[0].tot" -type "double3" -0.96062903907667141 0.88833301620169525 2.7876984054486798e-09 ;
 	setAttr ".tg[0].tor" -type "double3" 1.5957111911828516e-07 1.3077069394999329e-07 
 		-42.760827104504443 ;
-	setAttr ".lr" -type "double3" 89.999980559385506 7.9365028098142828e-05 -89.999978758368457 ;
+	setAttr ".lr" -type "double3" 89.999954492955496 0.00023108381031414888 -89.999950156186372 ;
 	setAttr ".rst" -type "double3" 0.59243178367614646 1.9751467462775343 -0.12531977891921964 ;
 	setAttr ".rsrr" -type "double3" 89.999999840428899 -1.9083328088781091e-14 -90.000000130770687 ;
 	setAttr ".int" 2;
@@ -14233,7 +14233,7 @@ createNode parentConstraint -n "Beefy_lLowerLegTopClstrG_parentConstraint1" -p "
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" 73.613086208784381 -1.5126629669159524 -79.051958185179728 ;
+	setAttr ".lr" -type "double3" 73.762938501360097 -1.610452482818538 -79.223030421233048 ;
 	setAttr ".rst" -type "double3" 0.59190158544047922 1.9691029824974573 0.00029944200729065915 ;
 	setAttr ".rsrr" -type "double3" 90.112160672172735 -0.012342239968707978 -89.984402301599459 ;
 	setAttr ".int" 2;
@@ -14326,7 +14326,7 @@ createNode parentConstraint -n "Beefy_lLowerLegTopGuideClstrG_parentConstraint1"
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" 73.613086208784381 -1.5126629669159524 -79.051958185179728 ;
+	setAttr ".lr" -type "double3" 73.762938501360097 -1.610452482818538 -79.223030421233048 ;
 	setAttr ".rst" -type "double3" 0.59190158544047922 1.9691029824974573 0.00029944200729065915 ;
 	setAttr ".rsrr" -type "double3" 90.112160672172735 -0.012342239968707978 -89.984402301599459 ;
 	setAttr ".int" 2;
@@ -14412,7 +14412,7 @@ createNode parentConstraint -n "Beefy_lHipCurveLctr_parentConstraint1" -p "Beefy
 		2.2132201971447607e-05 ;
 	setAttr ".tg[0].tor" -type "double3" 0.0092500132581848551 0.00047483284876447061 
 		0.000264220608603624 ;
-	setAttr ".lr" -type "double3" 72.812111440160137 17.459828986441 -84.795928991860421 ;
+	setAttr ".lr" -type "double3" 73.297070705739003 13.594408363125694 -83.725023250655326 ;
 	setAttr ".rst" -type "double3" 0.59132749396018014 3.3249853302769923 0.13106786679620022 ;
 	setAttr ".rsrr" -type "double3" 90.122210839267339 5.5091204272050067 -89.976198216262404 ;
 	setAttr ".int" 2;
@@ -14527,7 +14527,7 @@ createNode parentConstraint -n "Beefy_lUpperLegBtmClstrG_parentConstraint1" -p "
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" 73.613086208784381 -1.5126629669159524 -79.051958185179728 ;
+	setAttr ".lr" -type "double3" 73.762938501360097 -1.610452482818538 -79.223030421233048 ;
 	setAttr ".rst" -type "double3" 0.59190158544047922 1.9691029824974573 0.00029944200729065915 ;
 	setAttr ".rsrr" -type "double3" 90.112160672172735 -0.012342239968707978 -89.984402301599459 ;
 	setAttr ".int" 2;
@@ -14620,7 +14620,7 @@ createNode parentConstraint -n "Beefy_lUpperLegBtmGuideClstrG_parentConstraint1"
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" 73.613086208784381 -1.5126629669159524 -79.051958185179728 ;
+	setAttr ".lr" -type "double3" 73.762938501360097 -1.610452482818538 -79.223030421233048 ;
 	setAttr ".rst" -type "double3" 0.59190158544047922 1.9691029824974573 0.00029944200729065915 ;
 	setAttr ".rsrr" -type "double3" 90.112160672172735 -0.012342239968707978 -89.984402301599459 ;
 	setAttr ".int" 2;
@@ -14717,7 +14717,7 @@ createNode orientConstraint -n "Beefy_lKneeCurveCG_orientConstraint1" -p "Beefy_
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" 73.613086208784381 -1.5126629669159524 -79.051958185179728 ;
+	setAttr ".lr" -type "double3" 73.762938501360097 -1.610452482818538 -79.223030421233048 ;
 	setAttr ".rsrr" -type "double3" 90.112160672172749 -0.012342239968707978 -89.984402301599431 ;
 	setAttr -k on ".w0";
 createNode transform -n "Beefy_rKneeCurveLctr" -p "Beefy_curveNodesG";
@@ -14744,7 +14744,7 @@ createNode parentConstraint -n "Beefy_rKneeCurveLctr_parentConstraint1" -p "Beef
 	setAttr ".tg[0].tot" -type "double3" 0.96062903940866518 -0.88833301585877633 3.4612780419607247e-09 ;
 	setAttr ".tg[0].tor" -type "double3" -1.4493407925200285e-07 -1.4594235325268291e-07 
 		-42.76082709401102 ;
-	setAttr ".lr" -type "double3" -89.999999543713528 -4.8469374328594427e-05 90.000000521736382 ;
+	setAttr ".lr" -type "double3" -89.999998733621837 -0.00020076815488186847 90.000001264690638 ;
 	setAttr ".rst" -type "double3" -0.59243178367614746 1.9751467462775336 -0.12531977891922075 ;
 	setAttr ".rsrr" -type "double3" -89.999999855065937 6.361109362927032e-15 89.999999854057634 ;
 	setAttr ".int" 2;
@@ -14782,7 +14782,7 @@ createNode parentConstraint -n "Beefy_rLowerLegTopClstrG_parentConstraint1" -p "
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" -89.045305777310617 -0.47716814560053095 90.395263523606317 ;
+	setAttr ".lr" -type "double3" -89.059854312398087 -0.34174901319224898 90.387572021310405 ;
 	setAttr ".rst" -type "double3" -0.59190158572121276 1.9691029824975415 0.00029944213156065242 ;
 	setAttr ".rsrr" -type "double3" -89.88781924500968 0.012341942770731678 89.984808375913914 ;
 	setAttr ".int" 2;
@@ -14874,7 +14874,7 @@ createNode parentConstraint -n "Beefy_rLowerLegTopGuideClstrG_parentConstraint1"
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" -89.045305777310617 -0.47716814560053095 90.395263523606317 ;
+	setAttr ".lr" -type "double3" -89.059854312398087 -0.34174901319224898 90.387572021310405 ;
 	setAttr ".rst" -type "double3" -0.59190158572121276 1.9691029824975415 0.00029944213156065242 ;
 	setAttr ".rsrr" -type "double3" -89.88781924500968 0.012341942770731678 89.984808375913914 ;
 	setAttr ".int" 2;
@@ -14957,7 +14957,7 @@ createNode parentConstraint -n "Beefy_rHipCurveLctr_parentConstraint1" -p "Beefy
 	setAttr ".tg[0].tot" -type "double3" 1.3621738695372114 1.2275881440121372e-05 -2.213270212303442e-05 ;
 	setAttr ".tg[0].tor" -type "double3" 0.0092496027681414454 0.00047484206589024303 
 		0.00026421560376467681 ;
-	setAttr ".lr" -type "double3" -88.966878139243903 -21.289550072564897 90.025681225494196 ;
+	setAttr ".lr" -type "double3" -89.005752222284912 -17.415488893583625 90.09447629007407 ;
 	setAttr ".rst" -type "double3" -0.59132749396017981 3.3249853302769914 0.13106786679619897 ;
 	setAttr ".rsrr" -type "double3" -89.877789160732604 -5.5091204272049588 89.976198216262389 ;
 	setAttr ".int" 2;
@@ -15073,7 +15073,7 @@ createNode parentConstraint -n "Beefy_rUpperLegBtmClstrG_parentConstraint1" -p "
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" -89.045305777310617 -0.47716814560053095 90.395263523606317 ;
+	setAttr ".lr" -type "double3" -89.059854312398087 -0.34174901319224898 90.387572021310405 ;
 	setAttr ".rst" -type "double3" -0.59190158572121276 1.9691029824975415 0.00029944213156065242 ;
 	setAttr ".rsrr" -type "double3" -89.88781924500968 0.012341942770731678 89.984808375913914 ;
 	setAttr ".int" 2;
@@ -15167,7 +15167,7 @@ createNode parentConstraint -n "Beefy_rUpperLegBtmGuideClstrG_parentConstraint1"
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" -89.045305777310617 -0.47716814560053095 90.395263523606317 ;
+	setAttr ".lr" -type "double3" -89.059854312398087 -0.34174901319224898 90.387572021310405 ;
 	setAttr ".rst" -type "double3" -0.59190158572121276 1.9691029824975415 0.00029944213156065242 ;
 	setAttr ".rsrr" -type "double3" -89.88781924500968 0.012341942770731678 89.984808375913914 ;
 	setAttr ".int" 2;
@@ -15264,7 +15264,7 @@ createNode orientConstraint -n "Beefy_rKneeCurveCG_orientConstraint1" -p "Beefy_
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" -89.045305777310617 -0.47716814560053078 90.395263523606317 ;
+	setAttr ".lr" -type "double3" -89.059854312398073 -0.34174901319224893 90.387572021310405 ;
 	setAttr ".rsrr" -type "double3" -89.887819245009666 0.012341942770731673 89.984808375913886 ;
 	setAttr -k on ".w0";
 createNode transform -n "Beefy_Skeleton_Grp" -p "Beefy_MainC";
@@ -15302,7 +15302,7 @@ createNode parentConstraint -n "Beefy_lLowerArmCurveJ1_parentConstraint1" -p "Be
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" 93.954483084169382 -69.803877567697072 172.99075091445064 ;
+	setAttr ".lr" -type "double3" -2.2092415393862237 -51.992108081330102 -100.57001528265683 ;
 	setAttr ".rst" -type "double3" 3.6815130745885072 6.6631584167480469 0.11986147543155112 ;
 	setAttr ".rsrr" -type "double3" 0 -0.012781937622030571 0 ;
 	setAttr ".int" 2;
@@ -15330,7 +15330,7 @@ createNode parentConstraint -n "Beefy_lLowerArmCurveJ2_parentConstraint1" -p "Be
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" 74.418762932423505 -69.803879458717503 172.99075019688257 ;
+	setAttr ".lr" -type "double3" -16.135231644061548 -51.992108081330088 -100.57001528265675 ;
 	setAttr ".rst" -type "double3" 4.1151604652404714 6.6631584167480469 0.1199797144958325 ;
 	setAttr ".rsrr" -type "double3" 0 -0.017042583414779672 0 ;
 	setAttr ".int" 2;
@@ -15358,7 +15358,7 @@ createNode parentConstraint -n "Beefy_lLowerArmCurveJ3_parentConstraint1" -p "Be
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" 54.883042780677862 -69.803881349737921 172.99074947931425 ;
+	setAttr ".lr" -type "double3" -30.061220795062606 -51.99210808133013 -100.57001528265668 ;
 	setAttr ".rst" -type "double3" 4.548807855892437 6.6631584167480469 0.12009795356011387 ;
 	setAttr ".rsrr" -type "double3" 0 -0.012781937622025032 0 ;
 	setAttr ".int" 2;
@@ -15385,7 +15385,7 @@ createNode parentConstraint -n "Beefy_lElbowCurveJ_parentConstraint1" -p "Beefy_
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" 23.230443859316331 -36.607554309030768 -86.518629180662188 ;
+	setAttr ".lr" -type "double3" 7.2812952272458435 -9.3786905859413459 -92.482047178025098 ;
 	setAttr ".rst" -type "double3" 3.2478656768798819 6.6631584167480478 0.11980773040233203 ;
 	setAttr ".int" 2;
 	setAttr -k on ".w0";
@@ -15412,7 +15412,7 @@ createNode parentConstraint -n "Beefy_lUpperArmCurveJ1_parentConstraint1" -p "Be
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" 19.606947969729134 19.342750482463739 -65.43225020119587 ;
+	setAttr ".lr" -type "double3" 8.6114636959867976 33.370630543985087 -86.527477156755182 ;
 	setAttr ".rst" -type "double3" 2.0321941768237459 6.5670841218438554 0.12009438000626499 ;
 	setAttr ".rsrr" -type "double3" -0.00069555136585694021 0.014215279070427654 -2.8012394114872383 ;
 	setAttr ".int" 2;
@@ -15440,7 +15440,7 @@ createNode parentConstraint -n "Beefy_lUpperArmCurveJ2_parentConstraint1" -p "Be
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" 19.606948549180423 19.342752777536344 -65.432248451743007 ;
+	setAttr ".lr" -type "double3" 8.6114622559385658 33.37062936667845 -86.52747977477361 ;
 	setAttr ".rst" -type "double3" 2.4382806802333632 6.5877687434310346 0.11997568826771339 ;
 	setAttr ".rsrr" -type "double3" 0.0019946572734806608 0.017775005795820011 6.4027725214747013 ;
 	setAttr ".int" 2;
@@ -15468,7 +15468,7 @@ createNode parentConstraint -n "Beefy_lUpperArmCurveJ3_parentConstraint1" -p "Be
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" 19.606949128631825 19.342755072608881 -65.432246702290158 ;
+	setAttr ".lr" -type "double3" 8.6114608158904762 33.370628067699293 -86.527482392792052 ;
 	setAttr ".rst" -type "double3" 2.8421388956643083 6.6365731422701302 0.11986051680202009 ;
 	setAttr ".rsrr" -type "double3" 0.0014863099632964022 0.013297544357861795 6.3776650914800452 ;
 	setAttr ".int" 2;
@@ -15542,7 +15542,7 @@ createNode parentConstraint -n "Beefy_rLowerArmCurveJ1_parentConstraint1" -p "Be
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" 46.331017558592428 -73.486534831010928 -130.86911267054887 ;
+	setAttr ".lr" -type "double3" 77.803848065452982 -68.082871543933052 -146.91517787302385 ;
 	setAttr ".rst" -type "double3" -3.6815130649064649 6.6631584167480424 0.11976482592823853 ;
 	setAttr ".rsrr" -type "double3" -6.4922293601396997e-14 -0.0097171762957609167 1.1900108961448607e-18 ;
 	setAttr ".int" 2;
@@ -15572,7 +15572,7 @@ createNode parentConstraint -n "Beefy_rLowerArmCurveJ2_parentConstraint1" -p "Be
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" 42.362212219236476 -73.486539444796321 -130.86913676471875 ;
+	setAttr ".lr" -type "double3" 80.422304905968375 -68.082871543933052 -146.91517787302408 ;
 	setAttr ".rst" -type "double3" -4.1151604486971207 6.6631584167480433 0.11990239489129073 ;
 	setAttr ".rsrr" -type "double3" 5.0888874329578304e-14 -0.023172106363440068 2.8377647434669089e-18 ;
 	setAttr ".int" 2;
@@ -15602,7 +15602,7 @@ createNode parentConstraint -n "Beefy_rLowerArmCurveJ3_parentConstraint1" -p "Be
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" 38.393406641475401 -73.486544058578957 -130.86916085890184 ;
+	setAttr ".lr" -type "double3" 83.040761746483412 -68.08287154393301 -146.91517787302388 ;
 	setAttr ".rst" -type "double3" -4.5488078610994194 6.6631584167480433 0.12007089170205021 ;
 	setAttr ".rsrr" -type "double3" 2.5444437069492555e-14 -0.018911460676126753 2.3159860625265322e-18 ;
 	setAttr ".int" 2;
@@ -15630,7 +15630,7 @@ createNode parentConstraint -n "Beefy_rElbowCurveJ_parentConstraint1" -p "Beefy_
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" 14.396430690464008 -28.406016078300553 -88.721658720231659 ;
+	setAttr ".lr" -type "double3" 24.52618015660725 -29.621787297379555 -85.536502423001892 ;
 	setAttr ".rst" -type "double3" -3.2478656768798859 6.6631584167480442 0.11980773040233472 ;
 	setAttr ".rsrr" -type "double3" -3.9477856691216713e-14 0.024518096911265296 -3.0026010736321594e-18 ;
 	setAttr ".int" 2;
@@ -15660,7 +15660,7 @@ createNode parentConstraint -n "Beefy_rUpperArmCurveJ1_parentConstraint1" -p "Be
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" 13.492466437187687 20.393038033593943 -76.980323939213122 ;
+	setAttr ".lr" -type "double3" 22.395169866465803 18.710693330153465 -65.297276310808343 ;
 	setAttr ".rst" -type "double3" -2.0321941810979149 6.5670841219089535 0.12012089020530005 ;
 	setAttr ".rsrr" -type "double3" -0.00038916950672032621 0.0079536226857702483 -2.8012394021585618 ;
 	setAttr ".int" 2;
@@ -15690,7 +15690,7 @@ createNode parentConstraint -n "Beefy_rUpperArmCurveJ2_parentConstraint1" -p "Be
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" 13.492467170989993 20.39304010992841 -76.980321833357877 ;
+	setAttr ".lr" -type "double3" 22.395171106602216 18.71069510559607 -65.29727244492301 ;
 	setAttr ".rst" -type "double3" -2.4382806958250414 6.5877687434282119 0.12004867160865942 ;
 	setAttr ".rsrr" -type "double3" 0.0013335654703116608 0.011883813118416329 6.4027723810172903 ;
 	setAttr ".int" 2;
@@ -15720,7 +15720,7 @@ createNode parentConstraint -n "Beefy_rUpperArmCurveJ3_parentConstraint1" -p "Be
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" 13.492467904792431 20.393042186262804 -76.980319727502575 ;
+	setAttr ".lr" -type "double3" 22.395172346738807 18.710696881038455 -65.297268579037805 ;
 	setAttr ".rst" -type "double3" -2.8421389162529476 6.6365731424172214 0.11995058908007991 ;
 	setAttr ".rsrr" -type "double3" 0.0018265761722321551 0.016341798244972429 6.3776651536792164 ;
 	setAttr ".int" 2;
@@ -15791,7 +15791,7 @@ createNode parentConstraint -n "Beefy_lLowerLegCurveJ1_parentConstraint1" -p "Be
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" 76.966075179211273 17.459941851648868 -84.796484327503734 ;
+	setAttr ".lr" -type "double3" 77.409286478562024 13.594524598354154 -83.725570300130343 ;
 	setAttr ".rst" -type "double3" 0.59203080838747413 1.6429431464690434 -0.019291962574729878 ;
 	setAttr ".rsrr" -type "double3" 90.084936758744064 6.1950475606058584 -89.971783914956262 ;
 	setAttr ".int" 2;
@@ -15817,7 +15817,7 @@ createNode parentConstraint -n "Beefy_lLowerLegCurveJ2_parentConstraint1" -p "Be
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" 81.126901562266184 17.459942424946785 -84.796484439007344 ;
+	setAttr ".lr" -type "double3" 81.529709128045894 13.59452517058469 -83.725570300130371 ;
 	setAttr ".rst" -type "double3" 0.59220378769733062 1.3179185407765881 -0.062480795614096273 ;
 	setAttr ".rsrr" -type "double3" 90.057407631013533 8.2544445415597849 -89.968857346897991 ;
 	setAttr ".int" 2;
@@ -15843,7 +15843,7 @@ createNode parentConstraint -n "Beefy_lLowerLegCurveJ3_parentConstraint1" -p "Be
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" 85.287831751123932 17.459941373995424 -84.796484822818229 ;
+	setAttr ".lr" -type "double3" 85.650181768266506 13.594525655817828 -83.725570300130357 ;
 	setAttr ".rst" -type "double3" 0.59236192656210429 0.99289200401406541 -0.10568158168998174 ;
 	setAttr ".rsrr" -type "double3" 90.028390318298705 6.1996215611851131 -89.977663680870478 ;
 	setAttr ".int" 2;
@@ -15870,7 +15870,7 @@ createNode parentConstraint -n "Beefy_lKneeCurveJ_parentConstraint1" -p "Beefy_l
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" 73.613086208784381 -1.5126629669159524 -79.051958185179728 ;
+	setAttr ".lr" -type "double3" 73.762938501360097 -1.610452482818538 -79.223030421233048 ;
 	setAttr ".rst" -type "double3" 0.59190158544047922 1.9691029824974573 0.00029944200729065915 ;
 	setAttr ".rsrr" -type "double3" 90.112160672172735 -0.012342239968707978 -89.984402301599459 ;
 	setAttr ".int" 2;
@@ -15896,7 +15896,7 @@ createNode parentConstraint -n "Beefy_lUpperLegCurveJ1_parentConstraint1" -p "Be
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" 72.974394225478406 -15.193749789584581 -74.913441994488352 ;
+	setAttr ".lr" -type "double3" 73.393516434340611 -11.517033953728856 -76.289502821058989 ;
 	setAttr ".rst" -type "double3" 0.59165453958093761 2.9907337622780301 3.5869356910235448e-05 ;
 	setAttr ".rsrr" -type "double3" 90.07974741515649 -0.011020363141997131 -89.990938668762666 ;
 	setAttr ".int" 2;
@@ -15922,7 +15922,7 @@ createNode parentConstraint -n "Beefy_lUpperLegCurveJ2_parentConstraint1" -p "Be
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" 72.974388615170881 -15.193757442748213 -74.9134205878849 ;
+	setAttr ".lr" -type "double3" 73.393512487935993 -11.51704065678687 -76.289483055276719 ;
 	setAttr ".rst" -type "double3" 0.59172367777388846 2.6501901674765502 0.00011852541215750128 ;
 	setAttr ".rsrr" -type "double3" 90.079746428571781 -0.015743536481889201 -89.986580459545237 ;
 	setAttr ".int" 2;
@@ -15948,7 +15948,7 @@ createNode parentConstraint -n "Beefy_lUpperLegCurveJ3_parentConstraint1" -p "Be
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" 72.974369963354931 -15.193774470047483 -74.913349420499017 ;
+	setAttr ".lr" -type "double3" 73.393498884704812 -11.517056677497784 -76.289414922984847 ;
 	setAttr ".rst" -type "double3" 0.59180871827150361 2.3096465721876029 0.00021365970512136009 ;
 	setAttr ".rsrr" -type "double3" 90.079745972038225 -0.015744099096678205 -89.984918724452285 ;
 	setAttr ".int" 2;
@@ -16022,7 +16022,7 @@ createNode parentConstraint -n "Beefy_rLowerLegCurveJ1_parentConstraint1" -p "Be
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" -89.212895596571784 -21.289822342327064 90.026186317857764 ;
+	setAttr ".lr" -type "double3" -89.249092399803928 -17.415761867372694 90.094971304133637 ;
 	setAttr ".rst" -type "double3" -0.59202960118906411 1.642943146120484 -0.019291963318913051 ;
 	setAttr ".rsrr" -type "double3" -89.915024453568378 -6.195047593414456 89.971834949863009 ;
 	setAttr ".int" 2;
@@ -16051,7 +16051,7 @@ createNode parentConstraint -n "Beefy_rLowerLegCurveJ2_parentConstraint1" -p "Be
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" -89.452089824775172 -21.289822342327057 90.026186317857707 ;
+	setAttr ".lr" -type "double3" -89.48441098192761 -17.415761061855285 90.09497129945828 ;
 	setAttr ".rst" -type "double3" -0.59220282191116902 1.3179185405114744 -0.062480796140164101 ;
 	setAttr ".rsrr" -type "double3" -89.942543261714704 -8.2544444568383355 89.968755134677551 ;
 	setAttr ".int" 2;
@@ -16080,7 +16080,7 @@ createNode parentConstraint -n "Beefy_rLowerLegCurveJ3_parentConstraint1" -p "Be
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" -89.691178197841438 -21.289822342327064 90.026186317857764 ;
+	setAttr ".lr" -type "double3" -89.719670625301404 -17.415760257048341 90.094969793901555 ;
 	setAttr ".rst" -type "double3" -0.59236158857370014 0.99289200389166532 -0.10568158171999348 ;
 	setAttr ".rsrr" -type "double3" -89.971586109133597 -6.1996214801467895 89.977561642149766 ;
 	setAttr ".int" 2;
@@ -16107,7 +16107,7 @@ createNode parentConstraint -n "Beefy_rKneeCurveJ_parentConstraint1" -p "Beefy_r
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" -89.045305777310617 -0.47716814560053095 90.395263523606317 ;
+	setAttr ".lr" -type "double3" -89.059854312398087 -0.34174901319224898 90.387572021310405 ;
 	setAttr ".rst" -type "double3" -0.59190158572121276 1.9691029824975415 0.00029944213156065242 ;
 	setAttr ".rsrr" -type "double3" -89.88781924500968 0.012341942770731678 89.984808375913914 ;
 	setAttr ".int" 2;
@@ -16136,7 +16136,7 @@ createNode parentConstraint -n "Beefy_rUpperLegCurveJ1_parentConstraint1" -p "Be
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" -89.04169741254735 14.814975457369545 90.651701001206149 ;
+	setAttr ".lr" -type "double3" -89.070344344529573 11.211625565898974 90.577447430214164 ;
 	setAttr ".rst" -type "double3" -0.59165489157395768 2.990733762349862 3.5869658028873888e-05 ;
 	setAttr ".rsrr" -type "double3" -89.916032574874777 0.011020450373602584 89.990837144495529 ;
 	setAttr ".int" 2;
@@ -16165,7 +16165,7 @@ createNode parentConstraint -n "Beefy_rUpperLegCurveJ2_parentConstraint1" -p "Be
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" -89.041702897608744 14.814983114820569 90.651679549879304 ;
+	setAttr ".lr" -type "double3" -89.07034844873391 11.211633519899305 90.577426321625765 ;
 	setAttr ".rst" -type "double3" -0.5917246834831893 2.6501901677549466 0.00011852627974938083 ;
 	setAttr ".rsrr" -type "double3" -89.916033569831171 0.015743625659556938 89.986478930866795 ;
 	setAttr ".int" 2;
@@ -16194,7 +16194,7 @@ createNode parentConstraint -n "Beefy_rUpperLegCurveJ3_parentConstraint1" -p "Be
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" -89.041719296706901 14.815014182570676 90.651615415362684 ;
+	setAttr ".lr" -type "double3" -89.070360732302944 11.21166518351119 90.577363145402884 ;
 	setAttr ".rst" -type "double3" -0.59180997546944436 2.3096465725100108 0.00021366081682455787 ;
 	setAttr ".rsrr" -type "double3" -89.916033984522358 0.015744064298272648 89.984969466669412 ;
 	setAttr ".int" 2;
@@ -16281,7 +16281,7 @@ createNode parentConstraint -n "Beefy_HeadJ_parentConstraint1" -p "Beefy_HeadJ";
 	setAttr ".tg[0].tot" -type "double3" -1.9721522630525295e-31 -1.7763568394002505e-15 
 		2.7755575615628914e-17 ;
 	setAttr ".tg[0].tor" -type "double3" -89.999999999999986 -5.6155610889699581 90.000000000000014 ;
-	setAttr ".lr" -type "double3" 0.54322314485800982 -0.50707325782293533 -0.57388338692531615 ;
+	setAttr ".lr" -type "double3" 0.552194287243022 0.24219680263497115 -0.1126836205246271 ;
 	setAttr ".rst" -type "double3" -1.6366453038542142e-15 7.8875482516896032 0.091164110896648998 ;
 	setAttr ".int" 2;
 	setAttr -k on ".w0";
@@ -16309,7 +16309,7 @@ createNode parentConstraint -n "Beefy_Neck02J_parentConstraint1" -p "Beefy_Neck0
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" 18.739059025284742 0.48538680275764895 0.56268517459227196 ;
+	setAttr ".lr" -type "double3" 18.278117020723645 0.5736104484085659 -0.18587132379441237 ;
 	setAttr ".rst" -type "double3" -1.4993533195932392e-15 7.6059418713880369 -0.0012338248737526567 ;
 	setAttr ".rsrr" -type "double3" 18.165192810816958 0 0 ;
 	setAttr ".int" 2;
@@ -16356,7 +16356,7 @@ createNode parentConstraint -n "Beefy_Neck01J_parentConstraint1" -p "Beefy_Neck0
 	setAttr ".tg[0].tot" -type "double3" -1.9721522630525295e-31 8.8817841970012523e-16 
 		-1.3877787807814457e-17 ;
 	setAttr ".tg[0].tor" -type "double3" -89.999999999999986 -18.16519281081673 90.000000000000014 ;
-	setAttr ".lr" -type "double3" 3.5759673555541288e-14 -1.5116845947030908e-14 -6.9413421720249291 ;
+	setAttr ".lr" -type "double3" 2.9917246700946129e-14 -2.7640017280142282e-14 2.2263882770244602e-14 ;
 	setAttr ".rst" -type "double3" 0.56391173131594563 0.22319744884570325 3.1505215577251913e-16 ;
 	setAttr ".rsrr" -type "double3" 2.8965389033039759e-14 -2.1350527689788727e-14 -5.3967879122249561e-30 ;
 	setAttr ".int" 2;
@@ -16413,7 +16413,7 @@ createNode transform -n "BeefylArmUpLctr" -p "Beefy_lShoulderJ";
 	rename -uid "228D650D-4E49-D902-3397-2589FD7B1E19";
 	setAttr ".v" no;
 	setAttr ".t" -type "double3" 1.608369975857652 -7.1054273576010019e-15 -3.4922123103409302 ;
-	setAttr ".r" -type "double3" -6.8816205100452095e-14 -59.389859729990413 -2.5444438614695736e-14 ;
+	setAttr ".r" -type "double3" -6.8816205100452095e-14 -43.123258787606467 -2.5444438614695736e-14 ;
 	setAttr ".s" -type "double3" 1.0000000000000002 1 1.0000000000000004 ;
 createNode locator -n "BeefylArmUpLctrShape" -p "BeefylArmUpLctr";
 	rename -uid "2D66923F-481E-4A80-CB5C-8298F97B2689";
@@ -16435,7 +16435,7 @@ createNode orientConstraint -n "BeefylArmUpLctr_orientConstraint1" -p "BeefylArm
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
 	setAttr -s 2 ".tg";
-	setAttr ".lr" -type "double3" 3.0133611695367074e-15 -59.389411066932112 -6.6470011137097459e-16 ;
+	setAttr ".lr" -type "double3" -5.6489996278921094e-15 -43.122810124548153 4.9900780400014164e-15 ;
 	setAttr ".o" -type "double3" 0 -0.00044866305830107086 0 ;
 	setAttr ".rsrr" -type "double3" 0 -0.012259048455706847 0 ;
 	setAttr ".int" 2;
@@ -16460,7 +16460,7 @@ createNode parentConstraint -n "Beefy_lClavicleJ_parentConstraint1" -p "Beefy_lC
 		-6.9388939039072284e-17 ;
 	setAttr ".tg[0].tor" -type "double3" 5.1411695601836837e-14 5.3296766448627121e-14 
 		3.1805546814635168e-15 ;
-	setAttr ".lr" -type "double3" -6.9972202992197363e-14 -3.8166656177562201e-14 3.18055468146354e-15 ;
+	setAttr ".lr" -type "double3" -6.9972202992197363e-14 -6.0430538947806815e-14 3.6900256651699323e-29 ;
 	setAttr ".rst" -type "double3" 0.34449142440096203 0.0057328856310606933 -0.79190493033839315 ;
 	setAttr ".rsrr" -type "double3" -6.3611093629270348e-14 -4.4527765540489216e-14 
 		2.8624992133171673e-14 ;
@@ -16518,7 +16518,7 @@ createNode transform -n "BeefyrArmUpLctr" -p "Beefy_rShoulderJ";
 	rename -uid "D8C0FB4F-47DD-6C94-7C99-DEB228E325C5";
 	setAttr ".v" no;
 	setAttr ".t" -type "double3" -1.6083057876305205 0 3.1922123172078116 ;
-	setAttr ".r" -type "double3" 360 -50.0999111190863 -1.5013004680877306e-18 ;
+	setAttr ".r" -type "double3" 360 -52.122924358784871 -1.5013004680877306e-18 ;
 	setAttr ".s" -type "double3" 0.99999999999999944 0.99999999999999978 0.99999999999999967 ;
 createNode locator -n "BeefyrArmUpLctrShape" -p "BeefyrArmUpLctr";
 	rename -uid "47843723-4590-92F5-14A7-8E978E4C45A9";
@@ -16540,7 +16540,7 @@ createNode orientConstraint -n "BeefyrArmUpLctr_orientConstraint1" -p "BeefyrArm
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
 	setAttr -s 2 ".tg";
-	setAttr ".lr" -type "double3" -8.1916292555152653e-15 -50.099462456028085 1.5454327426750273e-14 ;
+	setAttr ".lr" -type "double3" -1.5834000218454406e-16 -52.122475695726649 3.237663886721165e-16 ;
 	setAttr ".o" -type "double3" 180 -0.00044866305822182718 5.3880692116522056e-36 ;
 	setAttr ".rsrr" -type "double3" 180 -0.012259048455632646 8.6209109357084446e-35 ;
 	setAttr ".int" 2;
@@ -16565,7 +16565,7 @@ createNode parentConstraint -n "Beefy_rClavicleJ_parentConstraint1" -p "Beefy_rC
 		2.7755575615628914e-17 ;
 	setAttr ".tg[0].tor" -type "double3" 1.921610732596837e-14 -9.1700653827483133e-16 
 		1.5902773407317584e-14 ;
-	setAttr ".lr" -type "double3" 7.3152757673660883e-14 -6.3611093629270193e-15 -2.2263882770244621e-14 ;
+	setAttr ".lr" -type "double3" 6.6791648310733855e-14 2.2263882770244614e-14 6.3611093629270462e-15 ;
 	setAttr ".rst" -type "double3" 0.34449142440096114 0.0057328856310613734 0.79190493033839282 ;
 	setAttr ".rsrr" -type "double3" -4.4527765540489222e-14 -3.180554681463516e-15 1.2358937634540437e-30 ;
 	setAttr ".int" 2;
@@ -16588,7 +16588,7 @@ createNode parentConstraint -n "Beefy_Spine04J_parentConstraint1" -p "Beefy_Spin
 	setAttr ".tg[0].tot" -type "double3" -5.9164567891575885e-31 8.8817841970012523e-16 
 		5.5511151231257827e-17 ;
 	setAttr ".tg[0].tor" -type "double3" -89.999999999999986 -0.95340496281792175 90.000000000000014 ;
-	setAttr ".lr" -type "double3" 0.43013033009663387 -0.60597175429465988 6.367588003226806 ;
+	setAttr ".lr" -type "double3" 0.57005230567450815 0.19651373726592064 -0.11287313520085566 ;
 	setAttr ".rst" -type "double3" 0.74353248569452113 -6.83481049534862e-16 2.4486467803217991e-16 ;
 	setAttr ".rsrr" -type "double3" 2.2263882770244608e-14 -2.2263882770244614e-14 9.541664044390544e-15 ;
 	setAttr ".int" 2;
@@ -16617,7 +16617,7 @@ createNode parentConstraint -n "Beefy_spine03J_parentConstraint1" -p "Beefy_spin
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" -1.2070978665265759 0.62770071530927696 0.189441436884734 ;
+	setAttr ".lr" -type "double3" -0.94190745628642336 0.67237312972496155 -0.1897191837816958 ;
 	setAttr ".rst" -type "double3" -1.3877787807814457e-16 1.0000000000000002 0 ;
 	setAttr ".int" 2;
 	setAttr -k on ".w0";
@@ -16646,7 +16646,7 @@ createNode parentConstraint -n "Beefy_spine02J_parentConstraint1" -p "Beefy_spin
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" 2.3560720766437484 0.72344749738025971 -0.26452652576658736 ;
+	setAttr ".lr" -type "double3" 1.7404120155946881 0.7293011593595411 -0.31423849326776893 ;
 	setAttr ".rst" -type "double3" -1.3877787807814457e-16 -5.5511151231257827e-17 0 ;
 	setAttr ".int" 2;
 	setAttr -k on ".w0";
@@ -16674,7 +16674,7 @@ createNode parentConstraint -n "Beefy_spine01J_parentConstraint1" -p "Beefy_spin
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" 7.8560856602158777 0.52251907687371413 -1.1659642871729214 ;
+	setAttr ".lr" -type "double3" 7.7753750341817209 0.52270283867248157 -1.1675259089701806 ;
 	setAttr ".rst" -type "double3" -1.3877787807814457e-16 -1.0000000000000002 0 ;
 	setAttr ".int" 2;
 	setAttr -k on ".w0";
@@ -16745,7 +16745,7 @@ createNode transform -n "Beefy_lLegUpLctr" -p "Beefy_lHipJ";
 	rename -uid "26CD1458-42EC-47AF-8C67-9A81BA816466";
 	setAttr ".v" no;
 	setAttr ".t" -type "double3" 1.3621744488908336 -2.01498973756431e-16 -8.8817841970012523e-16 ;
-	setAttr ".r" -type "double3" 0.03241460581646928 0.0039754514709189857 -14.277762413024902 ;
+	setAttr ".r" -type "double3" 0.03241460581646928 0.0039754514709189857 -10.325335502624512 ;
 	setAttr ".s" -type "double3" 1 1 1.0000000000000002 ;
 createNode locator -n "Beefy_lLegUpLctrShape" -p "Beefy_lLegUpLctr";
 	rename -uid "A38E28AC-4588-F6BD-AB96-9989A2A8616F";
@@ -16808,7 +16808,7 @@ createNode transform -n "Beefy_rLegUpLctr" -p "Beefy_rHipJ";
 	rename -uid "DC5B0E99-41EB-9129-7690-D9974A9153FC";
 	setAttr ".v" no;
 	setAttr ".t" -type "double3" -1.3621744488908332 2.9156906923566428e-16 -1.1102230246251565e-16 ;
-	setAttr ".r" -type "double3" 0.028214571674527868 0.0035693463059977234 -15.294294357299805 ;
+	setAttr ".r" -type "double3" 0.028214571674527868 0.0035693463059977234 -11.554964065551758 ;
 	setAttr ".s" -type "double3" 0.99999999999999989 0.99999999999999989 0.99999999999999989 ;
 createNode locator -n "Beefy_rLegUpLctrShape" -p "Beefy_rLegUpLctr";
 	rename -uid "507BBA90-435D-9928-7E6C-D49D2630B3D8";
@@ -183836,8 +183836,8 @@ select -ne :time1;
 	setAttr -cb on ".ihi";
 	setAttr -k on ".nds";
 	setAttr -cb on ".bnm";
-	setAttr ".o" 16;
-	setAttr ".unw" 16;
+	setAttr ".o" 6;
+	setAttr ".unw" 6;
 select -ne :hardwareRenderingGlobals;
 	setAttr ".vac" 2;
 	setAttr ".etmr" no;
